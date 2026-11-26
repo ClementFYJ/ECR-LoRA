@@ -1,10 +1,8 @@
 import os
 import os.path
-import random
 import time
 import torch
 import logging
-import numpy as np
 
 from utils.factory import get_model
 from utils.toolkit import print_args, format_elapsed_time
@@ -39,36 +37,9 @@ def initialize(args):
 def train(data_manager, model, args):
 
     curve_accy, curve_accy_with_task, curve_accy_task = {'top1': []}, {'top1': []}, {'top1': []}
-    start_task = 0
-    rolling_path = _rolling_checkpoint_path(args)
-
-    if rolling_path and args.get('resume_rolling_checkpoint', False) and os.path.isfile(rolling_path):
-        checkpoint = torch.load(rolling_path, map_location='cpu')
-        completed_task = checkpoint['completed_task']
-        for _ in range(completed_task + 1):
-            model.before_task(data_manager)
-            model.after_task()
-
-        load_result = model.network.load_state_dict(checkpoint['method_state'], strict=False)
-        method_markers = ('classifier_pool.', '.lora_', 'scaling_factor')
-        missing_method_keys = [
-            key for key in load_result.missing_keys
-            if any(marker in key for marker in method_markers)
-        ]
-        if load_result.unexpected_keys or missing_method_keys:
-            raise RuntimeError(
-                'Rolling checkpoint is incompatible: unexpected={}, missing method keys={}'.format(
-                    load_result.unexpected_keys, missing_method_keys))
-
-        curve_accy = checkpoint['curve_accy']
-        curve_accy_with_task = checkpoint['curve_accy_with_task']
-        curve_accy_task = checkpoint['curve_accy_task']
-        _restore_rng_state(checkpoint['rng_state'])
-        start_task = completed_task + 1
-        logging.info('Resumed rolling checkpoint {} after task {}'.format(rolling_path, completed_task))
 
     # Train and Eval sequentially for N tasks
-    for task in range(start_task, data_manager.task_num):
+    for task in range(data_manager.task_num):
         logging.info('='*80)
         model.before_task(data_manager)
 
@@ -84,20 +55,6 @@ def train(data_manager, model, args):
         time_end = time.time()
         logging.info('Evaluation time: {}'.format(format_elapsed_time(time_start, time_end)))
 
-        # The reported task metric is measured before after_task() consolidates
-        # and resets the current LoRA.  Save that exact state for readout
-        # controls when explicitly requested.
-        save_pre_after_task = (
-            args['save_ckp']
-            and args.get('save_final_pre_after_task_checkpoint', False)
-            and task == data_manager.task_num - 1
-        )
-        if save_pre_after_task:
-            torch.save(
-                model.network.state_dict(),
-                os.path.join(args['logfilename'], "task_{}.pth".format(int(task)))
-            )
-
         model.after_task()
 
         # logging
@@ -110,66 +67,5 @@ def train(data_manager, model, args):
         logging.info('(curve) top1 Acc task: {}'.format(curve_accy_task['top1']))
         logging.info('='*80)
 
-        if rolling_path:
-            _save_rolling_checkpoint(
-                rolling_path, model, task,
-                curve_accy, curve_accy_with_task, curve_accy_task)
-
-        # Upstream saves every task when --save_ckp is set.  Long classifier
-        # controls only need the final representation, so expose an opt-in
-        # final-only mode without changing the upstream default.
-        save_this_task = args['save_ckp'] and (
-            not args.get('save_final_checkpoint_only', False)
-            or task == data_manager.task_num - 1
-        ) and not save_pre_after_task
-        if save_this_task:
-            torch.save(
-                model.network.state_dict(),
-                os.path.join(args['logfilename'], "task_{}.pth".format(int(task)))
-            )
-
-    if rolling_path and args.get('delete_rolling_checkpoint_on_complete', False):
-        os.remove(rolling_path)
-        logging.info('Removed completed rolling checkpoint {}'.format(rolling_path))
-
-
-def _rolling_checkpoint_path(args):
-    checkpoint_dir = args.get('rolling_checkpoint_dir')
-    if not checkpoint_dir:
-        return None
-    os.makedirs(checkpoint_dir, exist_ok=True)
-    return os.path.join(checkpoint_dir, 'seed{}.pt'.format(args['seed']))
-
-
-def _save_rolling_checkpoint(path, model, completed_task,
-                             curve_accy, curve_accy_with_task, curve_accy_task):
-    method_markers = ('classifier_pool.', '.lora_', 'scaling_factor')
-    method_state = {
-        key: value.detach().cpu()
-        for key, value in model.network.state_dict().items()
-        if any(marker in key for marker in method_markers)
-    }
-    payload = {
-        'completed_task': completed_task,
-        'method_state': method_state,
-        'curve_accy': curve_accy,
-        'curve_accy_with_task': curve_accy_with_task,
-        'curve_accy_task': curve_accy_task,
-        'rng_state': {
-            'python': random.getstate(),
-            'numpy': np.random.get_state(),
-            'torch': torch.get_rng_state(),
-            'cuda': torch.cuda.get_rng_state_all(),
-        },
-    }
-    temporary_path = path + '.tmp'
-    torch.save(payload, temporary_path)
-    os.replace(temporary_path, path)
-    logging.info('Updated rolling checkpoint {} after task {}'.format(path, completed_task))
-
-
-def _restore_rng_state(rng_state):
-    random.setstate(rng_state['python'])
-    np.random.set_state(rng_state['numpy'])
-    torch.set_rng_state(rng_state['torch'])
-    torch.cuda.set_rng_state_all(rng_state['cuda'])
+        # save model
+        torch.save(model.network.state_dict(), os.path.join(args['logfilename'], "task_{}.pth".format(int(task)))) if args['save_ckp'] else None

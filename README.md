@@ -46,10 +46,10 @@ conda activate ecrlora
 Place the datasets under `data/`, or use the provided preparation script:
 
 ```bash
-bash scripts/prepare_data.sh all data
+bash scripts/prepare_data.sh imagenet-a data
 ```
 
-ImageNet-A and ImageNet-R use the fixed train/test split manifests included in the repository.
+Replace `imagenet-a` with `imagenet-r`, `domainnet`, or `cifar100` as needed. ImageNet-A and ImageNet-R use the included fixed train/test splits.
 
 ## Training
 
@@ -66,14 +66,27 @@ Each configuration includes the experiment seeds. To run an individual seed, app
 
 ### Baselines
 
-The baseline implementations and configurations are available in [`baselines/low-rank-cl`](baselines/low-rank-cl). For example, after following the [baseline setup instructions](baselines/low-rank-cl/README.md), run EWC-LoRA with:
+The other methods and their configurations are available in [`baselines/low-rank-cl`](baselines/low-rank-cl). Use the original low-rank-cl environment (Python 3.9, PyTorch 2.0.1, torchvision 0.15.2, timm 0.6.12):
 
 ```bash
+conda env create -f baselines/low-rank-cl/environment.yaml
+conda activate low-rank-cl
+python scripts/prepare_imagenet_splits.py --dataset imagenet-a
 cd baselines/low-rank-cl
-python main.py --device 0 --config configs/ewclora/imagenet-a.json
+ln -s ../../data data
 ```
 
-See [reproduction instructions](REPRODUCING.md) for the complete experimental setup and configurations.
+For ImageNet-R, prepare its split in the same way. The split preparation is not needed for CIFAR-100 or DomainNet. If `data` already points to the dataset directory, skip the symlink command.
+
+Run any of the baseline methods with, for example:
+
+```bash
+python main.py --device 0 --config configs/ewclora/imagenet-a.json
+python main.py --device 0 --config configs/inflora/imagenet-a.json
+python main.py --device 0 --config configs/sdlora/imagenet-a.json
+python main.py --device 0 --config configs/cllora/imagenet-a.json
+python main.py --device 0 --config configs/baseline/imagenet-a.json
+```
 
 ## Acknowledgments
 

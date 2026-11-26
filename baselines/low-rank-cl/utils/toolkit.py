@@ -29,10 +29,6 @@ def makedirs(path):
 
 def make_logdir(args):
     logdir = 'logs/{}/{}/t{}'.format(args['method'], args['dataset'], args['sessions'])
-    # Optional campaign isolation.  The default path remains byte-for-byte
-    # compatible with the upstream repository when no tag is provided.
-    if args.get('log_tag'):
-        logdir = os.path.join(logdir, str(args['log_tag']))
     if args['debug']:
         logdir = os.path.join(logdir, 'debug')
     makedirs(logdir)

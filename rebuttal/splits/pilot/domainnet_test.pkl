@@ -1,1 +1,0 @@
-../../../dataloaders/splits/domainnet_test.pkl
