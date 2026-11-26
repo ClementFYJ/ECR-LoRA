@@ -15,7 +15,7 @@
     "path": "README.md",
     "source": "original_supplement/README.md",
     "original_sha256": "a17a292e713469fd5a1eb637be00cf233d37ec7507e611e31459cfe28c2655ac",
-    "packaged_sha256": "856ccd67c7b45c244c9a2cbd1c486a9fd73a1b1b60e43b2d13321cd6caaed87b"
+    "packaged_sha256": "2cea669b28838244bcfd1191464075936d39770248091a6db5323b7e420b6065"
   },
   {
     "path": "REPRODUCIBILITY.md",
@@ -6989,5 +6989,428 @@
       "online_unified_formula_out_dir": "results/rebuttal/orthogonal_release/domainnet/online_unified_formula_out_dir"
     },
     "packaged_sha256": "1df9cb84287dacc0f34d06bb1dbcd06d5759d02ffbfa4e7e9499e3d2fc0ffde0"
+  },
+  {
+    "path": "baselines/low-rank-cl/LICENSE",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/LICENSE",
+    "original_sha256": "26ce3ff008ea4af71430dc7caa204ae4c78452c525fb59566f97530aeac67119",
+    "packaged_sha256": "26ce3ff008ea4af71430dc7caa204ae4c78452c525fb59566f97530aeac67119"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/baseline/cifar100.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/baseline/cifar100.json",
+    "original_sha256": "8042f8b976cdb7980eed84d90deda3727f0fa2de53c3ed578b4dec69f4b995fe",
+    "packaged_sha256": "8042f8b976cdb7980eed84d90deda3727f0fa2de53c3ed578b4dec69f4b995fe"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/baseline/domain.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/baseline/domain.json",
+    "original_sha256": "24ce3d4e80c41dd8fbef540ad4500ccab1077016db0df2f83a47cdc9d896c728",
+    "packaged_sha256": "24ce3d4e80c41dd8fbef540ad4500ccab1077016db0df2f83a47cdc9d896c728"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/baseline/imagenet-a.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/baseline/imagenet-a.json",
+    "original_sha256": "945fa92e08adbf2b6897a3a3378baeac3c177c6e7715000a69ac1a3cc3934de6",
+    "packaged_sha256": "945fa92e08adbf2b6897a3a3378baeac3c177c6e7715000a69ac1a3cc3934de6"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/baseline/imagenet-r.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/baseline/imagenet-r.json",
+    "original_sha256": "82f8059eb42137f48c85d9a72a99f448cabc23a62dac725fe57ab092ca48811c",
+    "packaged_sha256": "82f8059eb42137f48c85d9a72a99f448cabc23a62dac725fe57ab092ca48811c"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/cllora/cifar100.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/cllora/cifar100.json",
+    "original_sha256": "a6d8e3ad495305392d2996b96191caef208c913b7a2c0bd654fa309a444a37ae",
+    "packaged_sha256": "a6d8e3ad495305392d2996b96191caef208c913b7a2c0bd654fa309a444a37ae"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/cllora/imagenet-a.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/cllora/imagenet-a.json",
+    "original_sha256": "a040fdfde595a8dfd1377b511d0d8f50fddc27b553e860004c06a01a499ae14b",
+    "packaged_sha256": "a040fdfde595a8dfd1377b511d0d8f50fddc27b553e860004c06a01a499ae14b"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/cllora/imagenet-r.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/cllora/imagenet-r.json",
+    "original_sha256": "744c7b507e2ca1ccbc9118a03d53f883c5c3dbe0156db431d1b55e7ac7cf4f0b",
+    "packaged_sha256": "744c7b507e2ca1ccbc9118a03d53f883c5c3dbe0156db431d1b55e7ac7cf4f0b"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/cifar100.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/ewclora/cifar100.json",
+    "original_sha256": "5573c83335acf631d4cc1cf53609fce9687c20eea476a49a9e5115d065ea3c8b",
+    "packaged_sha256": "5573c83335acf631d4cc1cf53609fce9687c20eea476a49a9e5115d065ea3c8b"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/domain.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/ewclora/domain.json",
+    "original_sha256": "98cb2a6d3b33ca6a1010a5eb5dacac9defdf54d910a47ca856228f73cd694573",
+    "packaged_sha256": "98cb2a6d3b33ca6a1010a5eb5dacac9defdf54d910a47ca856228f73cd694573"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-a.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/ewclora/imagenet-a.json",
+    "original_sha256": "5f202a1fc63ec473ec0871f6b363b9d1b969ace4168bacb2d4c8fe6848caac0e",
+    "packaged_sha256": "5f202a1fc63ec473ec0871f6b363b9d1b969ace4168bacb2d4c8fe6848caac0e"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-r.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/ewclora/imagenet-r.json",
+    "original_sha256": "e720df0b10efa78bbcca338ba65e9c1a6e7cbc86bd6a5ba79d86299caaf86616",
+    "packaged_sha256": "e720df0b10efa78bbcca338ba65e9c1a6e7cbc86bd6a5ba79d86299caaf86616"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/inflora/cifar100.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/inflora/cifar100.json",
+    "original_sha256": "21e8a1f016e23f88904b6e8387cda5a40e5b65a36cc22c27478837597ca6c7db",
+    "packaged_sha256": "21e8a1f016e23f88904b6e8387cda5a40e5b65a36cc22c27478837597ca6c7db"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/inflora/domain.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/inflora/domain.json",
+    "original_sha256": "2e055c51d4b201c4a384706eb29f35d95a1ded9367bae7b93d63537a99920551",
+    "packaged_sha256": "2e055c51d4b201c4a384706eb29f35d95a1ded9367bae7b93d63537a99920551"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/inflora/imagenet-a.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/inflora/imagenet-a.json",
+    "original_sha256": "4153a6e249b515cad3a15a9f42a76149d0031421a64e8f3cc6d1ef241eefd5c7",
+    "packaged_sha256": "4153a6e249b515cad3a15a9f42a76149d0031421a64e8f3cc6d1ef241eefd5c7"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/inflora/imagenet-r.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/inflora/imagenet-r.json",
+    "original_sha256": "042cd8017c7656defa5eab0243392ef2346d75970b2a5801f7e9ecd088d30cdb",
+    "packaged_sha256": "042cd8017c7656defa5eab0243392ef2346d75970b2a5801f7e9ecd088d30cdb"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/cifar100.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/sdlora/cifar100.json",
+    "original_sha256": "f8ec0d5d49b31815506b423745a8ee8677390644d183302a8f80753995cd6ed2",
+    "packaged_sha256": "f8ec0d5d49b31815506b423745a8ee8677390644d183302a8f80753995cd6ed2"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/domain.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/sdlora/domain.json",
+    "original_sha256": "40b01d29ad2e2affcc597e584f034e1a6cef6e4aa19b6b95ef15861df8e62a78",
+    "packaged_sha256": "40b01d29ad2e2affcc597e584f034e1a6cef6e4aa19b6b95ef15861df8e62a78"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-a.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/sdlora/imagenet-a.json",
+    "original_sha256": "15be930914c047c4503f70071b90cf51335568478f4ecc8c2bf1c9973bea4cf6",
+    "packaged_sha256": "15be930914c047c4503f70071b90cf51335568478f4ecc8c2bf1c9973bea4cf6"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r.json",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/configs/sdlora/imagenet-r.json",
+    "original_sha256": "f3c65fa6021391974319c532e76fc59fbb0a12d0d37f8e638ff9d521a9a5ad78",
+    "packaged_sha256": "f3c65fa6021391974319c532e76fc59fbb0a12d0d37f8e638ff9d521a9a5ad78"
+  },
+  {
+    "path": "baselines/low-rank-cl/dataloaders/__init__.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/dataloaders/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "baselines/low-rank-cl/dataloaders/data.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/dataloaders/data.py",
+    "original_sha256": "c4f14318d0e4c500b55a279201d9c409cd7713184d09dd8b4de5a9e86c0aaa1f",
+    "packaged_sha256": "c4f14318d0e4c500b55a279201d9c409cd7713184d09dd8b4de5a9e86c0aaa1f"
+  },
+  {
+    "path": "baselines/low-rank-cl/dataloaders/data_manager.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/dataloaders/data_manager.py",
+    "original_sha256": "b6af2cb3206b1ac53ae670ebeaebcfd7b77ae5a0bd781b1f8f7b408b8757014a",
+    "packaged_sha256": "b6af2cb3206b1ac53ae670ebeaebcfd7b77ae5a0bd781b1f8f7b408b8757014a"
+  },
+  {
+    "path": "baselines/low-rank-cl/dataloaders/splits/domainnet_test.pkl",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/dataloaders/splits/domainnet_test.pkl",
+    "original_sha256": "b900e199af64c212d56338303b75b61d6f28f85d012d03ade6d210367cd34633",
+    "packaged_sha256": "b900e199af64c212d56338303b75b61d6f28f85d012d03ade6d210367cd34633"
+  },
+  {
+    "path": "baselines/low-rank-cl/dataloaders/splits/domainnet_train.pkl",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/dataloaders/splits/domainnet_train.pkl",
+    "original_sha256": "d1f088aa67d134892cd519da2d6b6667b23b8f7c46051e22d3c2d67b6dd4ce44",
+    "packaged_sha256": "d1f088aa67d134892cd519da2d6b6667b23b8f7c46051e22d3c2d67b6dd4ce44"
+  },
+  {
+    "path": "baselines/low-rank-cl/environment.yaml",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/environment.yaml",
+    "original_sha256": "c78d9377fcf1eda8b142480d909a8ad0d45b8a03dfa8c49ff28a0768907daea6",
+    "packaged_sha256": "c78d9377fcf1eda8b142480d909a8ad0d45b8a03dfa8c49ff28a0768907daea6"
+  },
+  {
+    "path": "baselines/low-rank-cl/main.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/main.py",
+    "original_sha256": "3717c48d0a60176678fd4824a395cee954d9a7ebfff82c05ae2925ed52e2ac9c",
+    "packaged_sha256": "3717c48d0a60176678fd4824a395cee954d9a7ebfff82c05ae2925ed52e2ac9c"
+  },
+  {
+    "path": "baselines/low-rank-cl/methods/__init__.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/methods/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "baselines/low-rank-cl/methods/base.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/methods/base.py",
+    "original_sha256": "0eed223e3ec70f36f37c2bc92d27949ffc843c8e10bde987dd1619dee8fa1ab4",
+    "packaged_sha256": "0eed223e3ec70f36f37c2bc92d27949ffc843c8e10bde987dd1619dee8fa1ab4"
+  },
+  {
+    "path": "baselines/low-rank-cl/methods/baseline.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/methods/baseline.py",
+    "original_sha256": "cde94cc5ed3518f8716f77decced9669a213597a01558b146d24375a4a203ddf",
+    "packaged_sha256": "cde94cc5ed3518f8716f77decced9669a213597a01558b146d24375a4a203ddf"
+  },
+  {
+    "path": "baselines/low-rank-cl/methods/cllora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/methods/cllora.py",
+    "original_sha256": "ec80c3a2b53dd6f31792b174d1f4fbbe6e9b9e576030240c4129984ade43ddd9",
+    "packaged_sha256": "ec80c3a2b53dd6f31792b174d1f4fbbe6e9b9e576030240c4129984ade43ddd9"
+  },
+  {
+    "path": "baselines/low-rank-cl/methods/ewclora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/methods/ewclora.py",
+    "original_sha256": "f011c97fb1df50b3475dd090064190bd14bbdba4346fb0d710befb386cd30d90",
+    "packaged_sha256": "f011c97fb1df50b3475dd090064190bd14bbdba4346fb0d710befb386cd30d90"
+  },
+  {
+    "path": "baselines/low-rank-cl/methods/inflora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/methods/inflora.py",
+    "original_sha256": "e01b46bfece0fd2381c69e20314bb2df21d7308b0160f1f396400129f38df5e3",
+    "packaged_sha256": "e01b46bfece0fd2381c69e20314bb2df21d7308b0160f1f396400129f38df5e3"
+  },
+  {
+    "path": "baselines/low-rank-cl/methods/sdlora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/methods/sdlora.py",
+    "original_sha256": "513e7697c82eb8a562ba27fb04019eda135e6331a3be02976b7881ebb6342490",
+    "packaged_sha256": "513e7697c82eb8a562ba27fb04019eda135e6331a3be02976b7881ebb6342490"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/modules/linears.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/modules/linears.py",
+    "original_sha256": "a9904a0949082657da19c60a9dab41a6a882429c0a01a0c547be79d98f190535",
+    "packaged_sha256": "a9904a0949082657da19c60a9dab41a6a882429c0a01a0c547be79d98f190535"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/net.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/net.py",
+    "original_sha256": "5bebae4280891944c3b169f2796237e71a5ffc8b5a43c99fdf0abaa3a2aaffec",
+    "packaged_sha256": "5bebae4280891944c3b169f2796237e71a5ffc8b5a43c99fdf0abaa3a2aaffec"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/net_cllora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/net_cllora.py",
+    "original_sha256": "18f36d484d268eda1c37a0e762586bae188be8090291c1cb9d92a4476b77644a",
+    "packaged_sha256": "18f36d484d268eda1c37a0e762586bae188be8090291c1cb9d92a4476b77644a"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/net_ewclora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/net_ewclora.py",
+    "original_sha256": "da7c8715febface21c27e4b5ec36d0a2c8d206ef542fc349e64b684f0623d9af",
+    "packaged_sha256": "da7c8715febface21c27e4b5ec36d0a2c8d206ef542fc349e64b684f0623d9af"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/net_inflora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/net_inflora.py",
+    "original_sha256": "5ad9c02050033c5e77826dc7cf8eeaffd187bb4b82c219792f15ad4653e4f5c7",
+    "packaged_sha256": "5ad9c02050033c5e77826dc7cf8eeaffd187bb4b82c219792f15ad4653e4f5c7"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/net_sdlora.py",
+    "source": "low-rank-cl reproduced experiment snapshot/models/net_sdlora.py",
+    "original_sha256": "28c00f1858dc3c2e1d7a45b188c7a0b1174525e906f9ebaa7ae30c5f986570b1",
+    "packaged_sha256": "28c00f1858dc3c2e1d7a45b188c7a0b1174525e906f9ebaa7ae30c5f986570b1"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/vit.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/vit.py",
+    "original_sha256": "d17f50dc01e01ecfe981e6159c566134e52e827613d55d2be649efa6ddac0908",
+    "packaged_sha256": "d17f50dc01e01ecfe981e6159c566134e52e827613d55d2be649efa6ddac0908"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/vit_cllora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/vit_cllora.py",
+    "original_sha256": "0bd25875b0f17c0483a7b345db11eaa236f8453db5ee7131987b48c5de1cf79a",
+    "packaged_sha256": "0bd25875b0f17c0483a7b345db11eaa236f8453db5ee7131987b48c5de1cf79a"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/vit_ewclora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/vit_ewclora.py",
+    "original_sha256": "0a7d9c9d20c6e8f8f7c7cacce77875e541e614628f0904e1997ed367f01e08d5",
+    "packaged_sha256": "0a7d9c9d20c6e8f8f7c7cacce77875e541e614628f0904e1997ed367f01e08d5"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/vit_inflora.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/models/vit_inflora.py",
+    "original_sha256": "f391a89158d0a8662a288d69ace188e5c3a55e893be395a58e496e8a17acf35c",
+    "packaged_sha256": "f391a89158d0a8662a288d69ace188e5c3a55e893be395a58e496e8a17acf35c"
+  },
+  {
+    "path": "baselines/low-rank-cl/models/vit_sdlora.py",
+    "source": "low-rank-cl reproduced experiment snapshot/models/vit_sdlora.py",
+    "original_sha256": "5690fe5e28a83018df4f083093c26652e067ee7f56d7c9bd7175833db0e9e5de",
+    "packaged_sha256": "5690fe5e28a83018df4f083093c26652e067ee7f56d7c9bd7175833db0e9e5de"
+  },
+  {
+    "path": "baselines/low-rank-cl/trainer.py",
+    "source": "low-rank-cl reproduced experiment snapshot/trainer.py",
+    "original_sha256": "a7b06085e3f02cd524923f975f78380c06e832d7570bce436afb0cfee0898b63",
+    "packaged_sha256": "a7b06085e3f02cd524923f975f78380c06e832d7570bce436afb0cfee0898b63"
+  },
+  {
+    "path": "baselines/low-rank-cl/utils/__init__.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/utils/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "baselines/low-rank-cl/utils/factory.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/utils/factory.py",
+    "original_sha256": "f0e5828cfb09778edf418811ad3efa17aa043772c2abc64a0a44afccdaf97653",
+    "packaged_sha256": "f0e5828cfb09778edf418811ad3efa17aa043772c2abc64a0a44afccdaf97653"
+  },
+  {
+    "path": "baselines/low-rank-cl/utils/function.py",
+    "source": "low-rank-cl@d007ef5c13a6d8a7d7db3eedf93f5e796e2ce429/utils/function.py",
+    "original_sha256": "54d622685b4f6b0ac75dc6c9fa22b24dacf4d2aa4e0a8396701884b7b4ea2b41",
+    "packaged_sha256": "54d622685b4f6b0ac75dc6c9fa22b24dacf4d2aa4e0a8396701884b7b4ea2b41"
+  },
+  {
+    "path": "baselines/low-rank-cl/utils/toolkit.py",
+    "source": "low-rank-cl reproduced experiment snapshot/utils/toolkit.py",
+    "original_sha256": "8cd0489667ffe11028fecff6b15bc415fff9cce9300896d436b6a5acb8197c16",
+    "packaged_sha256": "8cd0489667ffe11028fecff6b15bc415fff9cce9300896d436b6a5acb8197c16"
+  },
+  {
+    "path": "baselines/low-rank-cl/tools/evaluate_ewclora_readout_control.py",
+    "source": "low-rank-cl reproduced experiment snapshot/tools/evaluate_ewclora_readout_control.py",
+    "original_sha256": "85496aacb1326f9e9ba4bba012b1ce7072115988d37ccd02323940488af13e0b",
+    "packaged_sha256": "85496aacb1326f9e9ba4bba012b1ce7072115988d37ccd02323940488af13e0b"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-a-20s-ecrsplit.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-a-20s-ecrsplit.json",
+    "original_sha256": "dc7e26a95900f3a5b088cda68b40bc6681f2c86fafe63b7df78b176034773e8b",
+    "packaged_sha256": "e163f23c6422534fd3a6aeb75bfd2edb6bb9f1146e2700e5e6d649243bf871ef"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-a-t10-classifier-control-seed0-20260924.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-a-t10-classifier-control-seed0-20260924.json",
+    "original_sha256": "09b870483217613be1bb70049085cf46e4f62f0dd68949808f896f9ece1b1c1d",
+    "packaged_sha256": "4296086b823a81f7dcc0072ae0d4b370b7ba6e7f596575a7ba8d7018615e9c1e"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-a-t10-classifier-control-seed1-20260924.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-a-t10-classifier-control-seed1-20260924.json",
+    "original_sha256": "296b266352fce1a16281332bb455026faa73d5315aeabe5888cbbe988c33428b",
+    "packaged_sha256": "07dd62fc36e3f678aac06fd742614aafa865c5d9ce16145d9c50b903ca18ecca"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-a-t10-classifier-control-seed2-20260924.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-a-t10-classifier-control-seed2-20260924.json",
+    "original_sha256": "528bc1eca0a008cd86a7e5ff987673f1e93e055a93b50e32b9c2c133202c9734",
+    "packaged_sha256": "cb8b45a73cdf9cc3f5015fb26fcbbe307f2582b06399a7484b867b539907cd28"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-r-50s-ecrsplit.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-r-50s-ecrsplit.json",
+    "original_sha256": "dd49564ab4e636697a338f2a3a211afad330edebed595516f98e004fe246f1c7",
+    "packaged_sha256": "4a021c642fa996d362e09d5fa254199ee8a66e1b4d1e27567536098b51baff80"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-r-t10-classifier-control-seed0-20260924.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-r-t10-classifier-control-seed0-20260924.json",
+    "original_sha256": "1aed7a520367b5b5cebd23a133a0a1c5cd42e5f4cc1960b6348f07934947f788",
+    "packaged_sha256": "cb998b94177e2a85a8bc8a5376371dd75d317f2ff3ea4253d3277d82c0932a81"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-r-t10-classifier-control-seed1-20260924.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-r-t10-classifier-control-seed1-20260924.json",
+    "original_sha256": "bb00b3c5eb669bdfe997a8db6a21689e6edf461829b7fae97b9b7b82c5842bd3",
+    "packaged_sha256": "8b5dff739ee8f03d774061a1c96b8af9a687f9d7a5eab4f88bf56a9100123e64"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/ewclora/imagenet-r-t10-classifier-control-seed2-20260924.json",
+    "source": "low-rank-cl reproduced experiment config/configs/ewclora/imagenet-r-t10-classifier-control-seed2-20260924.json",
+    "original_sha256": "37a2147710e33b255638051d35e51a94df16d8d56fba0ac07b263b4573e0cd26",
+    "packaged_sha256": "a0c516fc76ae1a3d69315bbcfdd7c3bb7e554aa50d7f920dd1b314d95239a55f"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/inflora/imagenet-r-50s-ecrsplit.json",
+    "source": "low-rank-cl reproduced experiment config/configs/inflora/imagenet-r-50s-ecrsplit.json",
+    "original_sha256": "2e5f108afc3a9a134b85e46f17058698c57f8975a89b8ae36c9321d504b3826c",
+    "packaged_sha256": "263736df2508367e52405abaf1cc12798adb2e4f3841924f23408007a68ec1e1"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r-50s-ecrsplit-gc-parallel-seed2.json",
+    "source": "low-rank-cl reproduced experiment config/configs/sdlora/imagenet-r-50s-ecrsplit-gc-parallel-seed2.json",
+    "original_sha256": "71cfd54da8ce0cbeb9324d3b0a7f1bee7a005411eb4837e141ddf0481fe60e1f",
+    "packaged_sha256": "40456f286be8de8654c967e6156d8756e53eb1def85df9f7b5c6eefc1b2fa303"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r-50s-ecrsplit-gc-seed0.json",
+    "source": "low-rank-cl reproduced experiment config/configs/sdlora/imagenet-r-50s-ecrsplit-gc-seed0.json",
+    "original_sha256": "10dcefd36b56342e48b99f60c5df41f12952115e93fe402d9f4c047462fe326d",
+    "packaged_sha256": "da1e4941c3c24b94aea8ea7b11fc63a08ea5da127ee78ec9753a07c9f88dc50e"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r-50s-ecrsplit-gc-seed1.json",
+    "source": "low-rank-cl reproduced experiment config/configs/sdlora/imagenet-r-50s-ecrsplit-gc-seed1.json",
+    "original_sha256": "cc1abce7b692df10bcd5ef67a502226c5209eb34493124a4170c27b6b860b6dc",
+    "packaged_sha256": "fc4118dfba0b1f3bd05a88ede622e108ceff1a81385d681c5057e07d641cdce2"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r-50s-ecrsplit-gc-seed2.json",
+    "source": "low-rank-cl reproduced experiment config/configs/sdlora/imagenet-r-50s-ecrsplit-gc-seed2.json",
+    "original_sha256": "71cfd54da8ce0cbeb9324d3b0a7f1bee7a005411eb4837e141ddf0481fe60e1f",
+    "packaged_sha256": "40456f286be8de8654c967e6156d8756e53eb1def85df9f7b5c6eefc1b2fa303"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r-50s-ecrsplit-seed1.json",
+    "source": "low-rank-cl reproduced experiment config/configs/sdlora/imagenet-r-50s-ecrsplit-seed1.json",
+    "original_sha256": "2e6234cbf3139e517fe4a81a6c2c13be4b06f20dc6c99c87847caa4a15da1ae4",
+    "packaged_sha256": "968b1d0a80c5ff49c201f04e984b86dc7279fee2e9e2173c01c094c8e94d3950"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r-50s-ecrsplit-seeds02.json",
+    "source": "low-rank-cl reproduced experiment config/configs/sdlora/imagenet-r-50s-ecrsplit-seeds02.json",
+    "original_sha256": "3742bee5a724fd7dd15e063653d36d66ae0168eaf1ce2f7b1f1846da63e997c0",
+    "packaged_sha256": "beb501953db1e6d92cd6b24ab765877a138d2fd2aab5e9d1aa7bbfd4632a44b4"
+  },
+  {
+    "path": "baselines/low-rank-cl/configs/sdlora/imagenet-r-50s-ecrsplit.json",
+    "source": "low-rank-cl reproduced experiment config/configs/sdlora/imagenet-r-50s-ecrsplit.json",
+    "original_sha256": "fc90fbe9cb27373f697730792827b15d3ea1a5be5ed0d6d20e4253026ca4ade9",
+    "packaged_sha256": "ab55b14e9d992a5e2159462859db5886bf33b994818fbab8e3457b36a2dff432"
+  },
+  {
+    "path": "REPRODUCING.md",
+    "source": "release documentation",
+    "packaged_sha256": "0f0c3d64a83113338e38c77916c2ceb70578bf4df2d1c931a176b9cf1ee5ea0d"
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.md",
+    "source": "release documentation",
+    "packaged_sha256": "c9e4f1587ebc536079c806a5340fbf1e6fe289684a673f721c2447857f977ba5"
+  },
+  {
+    "path": "baselines/low-rank-cl/README.md",
+    "source": "release documentation",
+    "packaged_sha256": "7e51baee3c2c6af893118ea41e8bf3dc99f76c601f4d3c56b2c8868eaf8bf842"
+  },
+  {
+    "path": "assets/ecr_lora_overview.png",
+    "source": "ECR-LoRA submitted paper, Figure 1, page 3 (cropped at 288 dpi)",
+    "source_pdf_sha256": "0fd2cf00fc1406cf107f5807c3bcc72fff3e6b5ca40ab7f9f622e532467f5a3e",
+    "packaged_sha256": "f0a5cb679a3b52c480968a29bf07de94ab610be61507b7c33fd4991dfc1ff935"
   }
 ]
