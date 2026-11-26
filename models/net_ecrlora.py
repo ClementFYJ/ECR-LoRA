@@ -183,11 +183,7 @@ class ECRLoRANet(nn.Module):
         return {"logits": self.proxy_fc(features), "features": features}
 
     def inference_prefix(self, image, use_new=True, cache_prefix=True):
-        """Within-batch shared prefix; no persistent image/feature cache.
-
-        Use only in eval mode and for a contiguous shared-before-specific layout.
-        Training mode and interleaved layouts retain the original full forwards.
-        """
+        """Evaluate the common core blocks once when the layer layout permits it."""
         if (cache_prefix and not self.training and not self.image_encoder.training
                 and self.image_encoder.supports_prefix_suffix_routing()):
             return self.image_encoder.forward_prefix_tokens(image, use_new=use_new)
@@ -195,7 +191,7 @@ class ECRLoRANet(nn.Module):
 
     @torch.no_grad()
     def interface(self, image, use_new=True, return_info=False, prefix_tokens=None, cache_prefix=True):
-        """All-scan logits with one shared prefix, or the original uncached route."""
+        """Collect logits from all seen residual adapters."""
         if prefix_tokens is None:
             prefix_tokens = self.inference_prefix(image, use_new=use_new, cache_prefix=cache_prefix)
         logits = []
@@ -215,12 +211,7 @@ class ECRLoRANet(nn.Module):
 
     @torch.no_grad()
     def forward_core_and_allscan(self, image, use_new=True, cache_prefix=True):
-        """Return Core-only feature and All-scan logits from one shared prefix.
-
-        Residual-specific suffixes still run once per seen task; the Core-only
-        suffix runs once. Restoring residual gamma is handled by the original
-        forward_core_features in a finally block.
-        """
+        """Run the core-only and residual paths from the same shared prefix."""
         prefix = self.inference_prefix(image, use_new=use_new, cache_prefix=cache_prefix)
         core_features = self.forward_core_features(image, use_new=use_new, prefix_tokens=prefix)
         allscan_logits = self.interface(image, use_new=use_new, prefix_tokens=prefix, cache_prefix=False)

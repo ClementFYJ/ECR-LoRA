@@ -36,6 +36,8 @@ conda env create -f environment.yaml
 conda activate ecrlora
 ```
 
+The pretrained ImageNet-21K ViT-B/16 weights are downloaded automatically on the first run.
+
 ## Datasets
 
 - **CIFAR-100:** downloaded automatically by torchvision.
@@ -62,15 +64,14 @@ python main.py --device 0 --config configs/imagenet-r.json
 python main.py --device 0 --config configs/domainnet.json
 ```
 
-Each configuration includes the experiment seeds. To run an individual seed, append `--seed 0`. Model checkpoints are not saved by default; use `--save_ckp` to enable saving.
+Each configuration includes the experiment seeds. To run an individual seed, append `--seed 0`. All-scan and Core-prior accuracy are reported during training. Model checkpoints are not saved by default; use `--save_ckp` to enable saving.
 
 ### Baselines
 
-The other methods and their configurations are available in [`baselines/low-rank-cl`](baselines/low-rank-cl). Use the original low-rank-cl environment (Python 3.9, PyTorch 2.0.1, torchvision 0.15.2, timm 0.6.12):
+The other methods and their configurations are available in [`baselines/low-rank-cl`](baselines/low-rank-cl). They can be run in the same environment:
 
 ```bash
-conda env create -f baselines/low-rank-cl/environment.yaml
-conda activate low-rank-cl
+conda activate ecrlora
 python scripts/prepare_imagenet_splits.py --dataset imagenet-a
 cd baselines/low-rank-cl
 ln -s ../../data data

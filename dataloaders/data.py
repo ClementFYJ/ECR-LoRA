@@ -134,45 +134,6 @@ class iData(object):
     class_order = None
 
 
-class iToyCIL(iData):
-    use_path = False
-    common_trsf = [
-        transforms.ToTensor(),
-        transforms.Normalize(mean=(0.0, 0.0, 0.0), std=(1.0, 1.0, 1.0)),
-    ]
-    train_trsf = [transforms.Resize(224)]
-    test_trsf = [transforms.Resize(224)]
-
-    def __init__(self, args):
-        self.args = args
-        self.num_classes = int(args.get("toy_num_classes", 20))
-        self.train_per_class = int(args.get("toy_train_per_class", 2))
-        self.test_per_class = int(args.get("toy_test_per_class", 1))
-        self.image_size = int(args.get("toy_image_size", 32))
-        self.class_order = np.arange(self.num_classes).tolist()
-
-    def _make_split(self, per_class, seed_offset):
-        rng = np.random.default_rng(int(self.args.get("seed", 0)) + seed_offset)
-        images, targets = [], []
-        for class_id in range(self.num_classes):
-            base = (class_id * 13) % 255
-            for _ in range(per_class):
-                image = rng.integers(
-                    low=0,
-                    high=32,
-                    size=(self.image_size, self.image_size, 3),
-                    dtype=np.uint8,
-                )
-                image = np.clip(image + base, 0, 255).astype(np.uint8)
-                images.append(image)
-                targets.append(class_id)
-        return np.stack(images), np.asarray(targets)
-
-    def download_data(self):
-        self.train_data, self.train_targets = self._make_split(self.train_per_class, 0)
-        self.test_data, self.test_targets = self._make_split(self.test_per_class, 1000)
-
-
 class iCIFAR100(iData):
     use_path = False
     common_trsf = [

@@ -96,6 +96,7 @@ class ECRLoRA(BaseLearner):
             self._estimate_current_precision()
 
         super().after_task()
+        # Consolidate the core before rebuilding the current class prototypes.
         self.network.merge_shared_new_into_core(
             damping=self.fisher_damping,
             rho=self.fisher_precision_rho,
@@ -166,6 +167,7 @@ class ECRLoRA(BaseLearner):
 
         network = self._active_network()
         temp = max(float(self.cer_temperature), 1e-6)
+        # Stop gradients through the core-derived weights.
         with torch.no_grad():
             core_logits = network.proxy_fc(core_features) / temp
             probs = torch.softmax(core_logits, dim=1)
@@ -228,6 +230,7 @@ class ECRLoRA(BaseLearner):
         num_old = max(1, min(int(self.mix_num_old), int(self.cur_task)))
         old_task_ids = torch.randperm(self.cur_task, device=inputs.device)[:num_old].tolist()
         old_residuals = []
+        # Apply old adapters to current images, rather than replaying old samples.
         with torch.no_grad():
             for old_task in old_task_ids:
                 old_features = network.encode_task_features(inputs, int(old_task), use_new=True).detach()
@@ -253,6 +256,7 @@ class ECRLoRA(BaseLearner):
                 dtype=current_features.dtype,
             )
 
+        # Inject a small old-residual shift and keep the current label.
         mixed_features = current_features + alpha * old_residual.detach()
         raw_loss = F.cross_entropy(network.proxy_fc(mixed_features), targets)
         return weight * raw_loss, {
@@ -381,6 +385,7 @@ class ECRLoRA(BaseLearner):
 
         network.to(self.device)
         network.train()
+        # Estimate support for the new B factors with the rest of the model frozen.
         original_requires_grad = [(p, p.requires_grad) for p in network.parameters()]
         for p in network.parameters():
             p.requires_grad_(False)

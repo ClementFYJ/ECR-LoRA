@@ -10,7 +10,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from tools.inference_utils import (  # noqa: E402
+from utils.inference import (  # noqa: E402
     accuracy,
     build_model,
     collect_core_and_allscan,
@@ -42,6 +42,7 @@ FORMULAS = [
         "prior_norm": "raw",
         "beta": 0.5,
     },
+    # The main inference rule: local class probabilities plus a core-only entropy prior.
     {
         "name": "entropy_core_prior_beta_4",
         "label": "Entropy-Guided Core-Prior Inference, beta=4",

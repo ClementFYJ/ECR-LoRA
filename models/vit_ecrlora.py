@@ -71,6 +71,7 @@ class SharedBranchLoRA(nn.Module):
     @torch.no_grad()
     def reinit_new_from_core(self):
         if self.seed_A_from_core:
+            # Keep the core input basis, but start from a zero candidate update.
             self.new.lora_A.weight.copy_(self.core.lora_A.weight)
             self.new.lora_B.weight.zero_()
         else:
@@ -116,6 +117,7 @@ class SharedBranchLoRA(nn.Module):
         else:
             U_c = self._sar_core_basis
 
+        # SAR acts on the full LoRA update BA, not the factors separately.
         delta_new = self.new.lora_B.weight @ self.new.lora_A.weight
         proj = U_c @ (U_c.T @ delta_new)
         residual = delta_new - proj
@@ -129,6 +131,7 @@ class SharedBranchLoRA(nn.Module):
     def accumulate_task_precision(self):
         grad = self.new.lora_B.weight.grad
         if grad is not None:
+            # One support value per rank component.
             self.task_precision += grad.detach().pow(2).mean(dim=0)
 
     @torch.no_grad()
@@ -169,6 +172,8 @@ class SharedBranchLoRA(nn.Module):
             gamma_vec = torch.full((self.rank,), gamma, device=delta_new.device, dtype=delta_new.dtype)
             target = old_memory + gamma * delta_new
 
+        # With a shared, frozen A, the merged matrix already has rank at most r.
+        # The SVD then only refactorizes it into balanced LoRA factors.
         B_next, A_next, _ = _svd_to_lora(target, self.rank, fallback_rows=self.core.lora_A.weight.data)
         self.core.lora_B.weight.copy_(B_next)
         self.core.lora_A.weight.copy_(A_next)

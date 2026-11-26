@@ -227,9 +227,15 @@ class iDomainNet(iData):
             with open(test_pkl_path, 'wb') as f:
                 pickle.dump(test_data_config, f)
 
-        self.train_data = np.array(train_data_config['data'])
+        # The split files use data/DomainNet; honor the configured dataset root.
+        def rebase(path):
+            parts = os.path.normpath(path).split(os.sep)
+            index = [part.lower() for part in parts].index('domainnet')
+            return os.path.join(self.args['data_path'], *parts[index + 1:])
+
+        self.train_data = np.array([rebase(p) for p in train_data_config['data']])
         self.train_targets = np.array(train_data_config['targets'])
-        self.test_data = np.array(test_data_config['data'])
+        self.test_data = np.array([rebase(p) for p in test_data_config['data']])
         self.test_targets = np.array(test_data_config['targets'])
 
 

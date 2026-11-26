@@ -9,15 +9,12 @@ from dataloaders.data import (
     iIMAGENET_R,
     iIMAGENET_A,
     iDomainNet,
-    iToyCIL,
 )
 
 
 def _get_idata(dataset_name, args=None):
     name = dataset_name.lower()
-    if name in {'toy-cil', 'toy_cil'}:
-        return iToyCIL(args)
-    elif name == 'cifar100':
+    if name == 'cifar100':
         return iCIFAR100(args)
     elif name == 'imagenet-r':
         return iIMAGENET_R(args)

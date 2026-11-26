@@ -113,8 +113,8 @@ def _run_online_core_prior_eval(data_manager, model, args, stage_results, task):
     if not bool(args.get("online_core_prior_eval", False)):
         return
 
-    from tools.inference_utils import collect_core_and_allscan, task_ranges
-    from tools.online_inference import FORMULAS, evaluate_stage, summarize, write_markdown
+    from utils.inference import collect_core_and_allscan, task_ranges
+    from utils.core_prior import FORMULAS, evaluate_stage, summarize, write_markdown
 
     task_num = int(task) + 1
     task_ranges(args, task_num)
