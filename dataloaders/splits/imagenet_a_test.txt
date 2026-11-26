@@ -1,0 +1,1504 @@
+# ECRLoRA fixed split for imagenet-a
+# stratified train/test split: 80/20
+# split seed: 42
+# split: test
+n01498041/0.000348_chameleon _ box turtle_0.55540705.jpg
+n01498041/0.000539_American alligator _ American alligator_0.85773236.jpg
+n01498041/0.000904_nail _ nail_0.89647555.jpg
+n01498041/0.002115_parachute _ reel_0.6357653.jpg
+n01498041/0.002329_shovel _ shovel_0.9193225.jpg
+n01498041/0.003131_spatula _ spatula_0.9721848.JPEG
+n01498041/0.006187_spider web _ spider web_0.6316925.jpg
+n01498041/0.006611_nail _ nail_0.76995707.jpg
+n01498041/0.012382_snail _ snail_0.95674086.jpg
+n01498041/0.014708_sea lion _ sea lion_0.99241525.jpg
+n01498041/0.024857_snail _ snail_0.87010866.jpg
+n01498041/0.045238_shipwreck _ shipwreck_0.8231437.jpg
+n01498041/0.045298_starfish _ hermit crab_0.75216395.jpg
+n01498041/0.103865_pufferfish _ pufferfish_0.7756802.jpg
+n01498041/0.125123_volcano _ volcano_0.8716065.jpg
+n01531178/0.000033_sundial _ sundial_0.99005336.jpg
+n01531178/0.000154_suspension bridge _ suspension bridge_0.7188599.jpg
+n01531178/0.000169_baboon _ baboon_0.8697029.jpg
+n01531178/0.000303_clothes iron _ clothes iron_0.91222334.jpg
+n01531178/0.000409_suspension bridge _ suspension bridge_0.5387355.jpg
+n01531178/0.000429_armadillo _ mosque_0.90701246.jpg
+n01531178/0.000517_wheelbarrow _ wheelbarrow_0.89246833.jpg
+n01531178/0.000575_German Shepherd Dog _ digital clock_0.18391216.jpg
+n01531178/0.000661_marmot _ marmot_0.5617064.jpg
+n01531178/0.000665_hummingbird _ hummingbird_0.9976804.jpg
+n01531178/0.000690_sundial _ golf cart_0.37056988.jpg
+n01531178/0.000871_sundial _ sundial_0.76950157.jpg
+n01531178/0.000876_chain _ tricycle_0.842419.jpg
+n01531178/0.001187_vulture _ vulture_0.81028295.jpg
+n01531178/0.001382_American robin _ American robin_0.99953544.jpg
+n01531178/0.001731_rhinoceros beetle _ rhinoceros beetle_0.66457117.jpg
+n01531178/0.002073_junco _ junco_0.4389089.jpg
+n01531178/0.002331_doormat _ flagpole_0.54631597.jpg
+n01531178/0.003928_jay _ jay_0.8921787.jpg
+n01531178/0.005636_toucan _ toucan_0.87000734.jpg
+n01534433/0.000026_golf cart _ golf cart_0.8319353.jpg
+n01534433/0.000030_doormat _ doormat_0.8502354.jpg
+n01534433/0.000057_marmot _ marmot_0.7691752.jpg
+n01534433/0.000131_sea lion _ sea lion_0.99667895.jpg
+n01534433/0.000138_balance beam _ balance beam_0.6016599.jpg
+n01534433/0.000278_suspension bridge _ suspension bridge_0.6074405.jpg
+n01534433/0.000460_baboon _ sea lion_0.767521.jpg
+n01534433/0.000648_parking meter _ parking meter_0.864404.jpg
+n01534433/0.000672_shovel _ shovel_0.83931243.jpg
+n01534433/0.000810_baseball player _ baseball player_0.7113.jpg
+n01534433/0.000828_doormat _ doormat_0.46749464.jpg
+n01534433/0.000853_balance beam _ parking meter_0.5125613.jpg
+n01534433/0.001144_snowplow _ snowplow_0.5620773.jpg
+n01534433/0.001174_bald eagle _ bald eagle_0.552877.jpg
+n01534433/0.001499_vulture _ vulture_0.528751.jpg
+n01534433/0.001866_wheelbarrow _ wheelbarrow_0.72974044.jpg
+n01534433/0.003427_sulphur-crested cockatoo _ sulphur-crested cockatoo_0.7642135.jpg
+n01534433/0.004413_vulture _ vulture_0.41730365.jpg
+n01534433/0.004573_stingray _ stingray_0.97124094.jpg
+n01534433/0.004787_pretzel _ pretzel_0.5048585.jpg
+n01558993/0.000056_billiard table _ billiard table_0.98278195.jpg
+n01558993/0.000210_tricycle _ tricycle_0.917258.jpg
+n01558993/0.000315_cliff _ cliff_0.91472.jpg
+n01558993/0.000317_sundial _ sundial_0.59683317.jpg
+n01558993/0.000406_barn _ barn_0.603631.jpg
+n01558993/0.000455_sundial _ sundial_0.9858024.jpg
+n01558993/0.000488_flagpole _ flagpole_0.92129374.jpg
+n01558993/0.000559_parking meter _ parking meter_0.9010279.jpg
+n01558993/0.000857_white-headed capuchin _ white-headed capuchin_0.7821471.jpg
+n01558993/0.000868_wheelbarrow _ jeep_0.53779846.jpg
+n01558993/0.001518_marmot _ baboon_0.5453422.jpg
+n01558993/0.001659_golf cart _ golf cart_0.69338584.jpg
+n01558993/0.001700_grand piano _ grand piano_0.5822162.jpg
+n01558993/0.002015_flatworm _ flatworm_0.880358.jpg
+n01558993/0.002246_doormat _ doormat_0.9069131.jpg
+n01558993/0.002734_tank _ tank_0.54702824.jpg
+n01558993/0.002756_tank _ tank_0.39202526.jpg
+n01558993/0.004679_toucan _ koala_0.658154.jpg
+n01558993/0.007696_bald eagle _ bald eagle_0.4581693.jpg
+n01558993/0.010645_bubble _ bubble_0.5430495.jpg
+n01580077/0.000483_marmot _ marmot_0.8091637.jpg
+n01580077/0.001838_jeep _ jeep_0.41451877.jpg
+n01580077/0.001927_sea lion _ sea lion_0.7142333.jpg
+n01580077/0.002652_rocking chair _ mosque_0.44133556.jpg
+n01580077/0.003698_bow _ beaker_0.6591131.jpg
+n01580077/0.004003_flagpole _ suspension bridge_0.7721169.jpg
+n01580077/0.004110_white-headed capuchin _ white-headed capuchin_0.738509.jpg
+n01580077/0.004134_white-headed capuchin _ white-headed capuchin_0.94399315.jpg
+n01580077/0.005923_toucan _ toucan_0.99929905.jpg
+n01580077/0.010368_shovel _ shovel_0.47602847.jpg
+n01580077/0.013317_racket _ racket_0.8780354.jpg
+n01580077/0.015341_white-headed capuchin _ white-headed capuchin_0.78004014.jpg
+n01614925/0.000007_cliff _ cliff_0.99714214.jpg
+n01614925/0.000120_submarine _ submarine_0.655883.jpg
+n01614925/0.000121_goose _ goose_0.83795583.jpg
+n01614925/0.000160_volcano _ volcano_0.67753476.jpg
+n01614925/0.000175_candle _ candle_0.6261226.jpg
+n01614925/0.000454_American black bear _ American black bear_0.82686585.jpg
+n01614925/0.000623_fountain _ fountain_0.7248914.jpg
+n01614925/0.000980_water tower _ water tower_0.96338785.jpg
+n01614925/0.001240_volcano _ volcano_0.9706035.jpg
+n01614925/0.001243_sea lion _ sea lion_0.7718491.jpg
+n01614925/0.001249_white-headed capuchin _ white-headed capuchin_0.9709056.jpg
+n01614925/0.002516_oystercatcher _ oystercatcher_0.7382639.jpg
+n01614925/0.006817_junco _ junco_0.43904188.jpg
+n01614925/0.011050_mongoose _ vulture_0.94767696.jpg
+n01614925/0.015648_skunk _ skunk_0.9371672.jpg
+n01614925/0.016711_hummingbird _ hummingbird_0.7185538.jpg
+n01614925/0.030435_American black bear _ American black bear_0.77489984.jpg
+n01616318/0.000151_sea lion _ sea lion_0.70867217.jpg
+n01616318/0.000225_American black bear _ American black bear_0.9898281.jpg
+n01616318/0.000248_sundial _ sundial_0.77089417.jpg
+n01616318/0.000373_sea lion _ sea lion_0.9984971.jpg
+n01616318/0.000598_marmot _ marmot_0.73384744.jpg
+n01616318/0.000804_junco _ junco_0.98187995.jpg
+n01616318/0.001648_wheelbarrow _ wheelbarrow_0.87453693.jpg
+n01616318/0.001725_sundial _ sundial_0.25302488.jpg
+n01616318/0.002422_bald eagle _ bald eagle_0.99964666.jpg
+n01616318/0.002547_golf cart _ golf cart_0.49506044.jpg
+n01616318/0.002708_oystercatcher _ oystercatcher_0.76230794.jpg
+n01616318/0.002855_junco _ junco_0.82904476.jpg
+n01616318/0.003563_red fox _ red fox_0.21631776.jpg
+n01616318/0.003947_toucan _ toucan_0.99760735.jpg
+n01616318/0.011983_steam locomotive _ garbage truck_0.55123156.jpg
+n01631663/0.000006_washing machine _ washing machine_0.9915598.jpg
+n01631663/0.000202_green iguana _ agama_0.5907413.jpg
+n01631663/0.000963_goblet _ goblet_0.9892291.jpg
+n01631663/0.001242_ant _ leafhopper_0.57769996.jpg
+n01631663/0.001346_goblet _ goblet_0.6307947.jpg
+n01631663/0.001426_syringe _ syringe_0.935964.jpg
+n01631663/0.001462_scorpion _ scorpion_0.9803962.jpg
+n01631663/0.001583_cliff _ shovel_0.9212211.jpg
+n01631663/0.002064_flatworm _ flatworm_0.9994837.jpg
+n01631663/0.003465_grasshopper _ grasshopper_0.4258938.jpg
+n01631663/0.003640_mantis _ mantis_0.742904.jpg
+n01641577/0.000007_scorpion _ scorpion_0.9986915.jpg
+n01641577/0.000160_green iguana _ green iguana_0.7588723.jpg
+n01641577/0.000216_ant _ ant_0.98329157.jpg
+n01641577/0.000781_ant _ ant_0.86289304.jpg
+n01641577/0.001705_cockroach _ cockroach_0.90022594.jpg
+n01641577/0.001832_mantis _ weevil_0.48622987.jpg
+n01641577/0.001925_agama _ chameleon_0.9639647.jpg
+n01641577/0.002131_armadillo _ sandal_0.8627737.jpg
+n01641577/0.003644_cockroach _ cockroach_0.5992503.jpg
+n01641577/0.004832_dragonfly _ dragonfly_0.49196324.jpg
+n01641577/0.006515_fox squirrel _ lion_0.34135142.jpg
+n01641577/0.007472_skunk _ skunk_0.9430955.jpg
+n01641577/0.009836_bell pepper _ bell pepper_0.84202665.jpg
+n01641577/0.014179_green iguana _ revolver_0.92072487.jpg
+n01641577/0.017159_parachute _ parachute_0.6809239.jpg
+n01641577/0.021161_syringe _ rhinoceros beetle_0.831997.jpg
+n01641577/0.021879_cockroach _ cockroach_0.86319476.jpg
+n01641577/0.024398_oystercatcher _ oystercatcher_0.72440726.jpg
+n01641577/0.045491_chameleon _ chameleon_0.8470547.jpg
+n01641577/0.050990_armadillo _ duck_0.43673676.jpg
+n01669191/0.001471_cottontail rabbit _ cottontail rabbit_0.6736265.jpg
+n01669191/0.002078_baboon _ unicycle_0.7228384.jpg
+n01669191/0.002987_porcupine _ pufferfish_0.96503985.jpg
+n01669191/0.004302_mongoose _ mongoose_0.5783528.jpg
+n01669191/0.007653_red fox _ armadillo_0.4384385.jpg
+n01669191/0.017534_armadillo _ armadillo_0.9954715.jpg
+n01669191/0.019553_cottontail rabbit _ American robin_0.35374856.jpg
+n01669191/0.025226_stick insect _ stick insect_0.36410248.jpg
+n01669191/0.033834_snail _ manhole cover_0.6146542.jpg
+n01669191/0.041530_armadillo _ armadillo_0.85302365.jpg
+n01669191/0.045908_rhinoceros beetle _ hermit crab_0.6510673.jpg
+n01669191/0.048640_hermit crab _ hermit crab_0.9279067.jpg
+n01669191/0.084328_armadillo _ skunk_0.5739938.jpg
+n01677366/0.000323_goose _ goose_0.57691437.jpg
+n01677366/0.000360_armadillo _ sundial_0.27086732.jpg
+n01677366/0.000608_umbrella _ submarine_0.38412333.jpg
+n01677366/0.000827_dragonfly _ dragonfly_0.96500045.jpg
+n01677366/0.001038_spider web _ spider web_0.96226186.jpg
+n01677366/0.001213_hummingbird _ baboon_0.74007374.jpg
+n01677366/0.001374_mongoose _ mongoose_0.94889355.jpg
+n01677366/0.001523_custard apple _ custard apple_0.96189827.jpg
+n01677366/0.001745_sea lion _ sea lion_0.98839885.jpg
+n01677366/0.002701_agama _ agama_0.97168434.jpg
+n01677366/0.002739_great egret _ great egret_0.91401154.jpg
+n01677366/0.003274_sundial _ sundial_0.9401923.jpg
+n01677366/0.004613_red fox _ baboon_0.78106254.jpg
+n01677366/0.005519_mongoose _ fox squirrel_0.8835363.jpg
+n01677366/0.005880_white-headed capuchin _ white-headed capuchin_0.99710757.jpg
+n01677366/0.007539_cliff _ cliff_0.58699125.jpg
+n01677366/0.015026_chameleon _ stick insect_0.45793208.jpg
+n01677366/0.015166_toucan _ toucan_0.82984525.jpg
+n01677366/0.015394_crayfish _ crayfish_0.44190755.jpg
+n01677366/0.022679_fox squirrel _ fox squirrel_0.5825963.jpg
+n01687978/0.000067_golf cart _ golf cart_0.29339108.jpg
+n01687978/0.000266_white-headed capuchin _ white-headed capuchin_0.9957.jpg
+n01687978/0.000402_shipwreck _ shipwreck_0.6375395.jpg
+n01687978/0.000468_cottontail rabbit _ fox squirrel_0.9345304.jpg
+n01687978/0.000507_wheelbarrow _ wheelbarrow_0.4821989.jpg
+n01687978/0.000620_soap dispenser _ rotary dial telephone_0.2722201.jpg
+n01687978/0.001287_mosque _ viaduct_0.52647144.jpg
+n01687978/0.004769_forklift _ forklift_0.52894753.jpg
+n01687978/0.006391_chameleon _ chameleon_0.99296546.jpg
+n01687978/0.008832_cliff _ cliff_0.9858984.jpg
+n01687978/0.041379_bison _ bison_0.9278755.jpg
+n01687978/0.044071_chameleon _ chameleon_0.9916236.jpg
+n01687978/0.048751_bow _ bow_0.99134374.jpg
+n01687978/0.071935_green iguana _ green iguana_0.96222895.jpg
+n01694178/0.000437_cliff _ cliff_0.9680195.jpg
+n01694178/0.000469_bow _ bow_0.98884845.jpg
+n01694178/0.001170_newt _ newt_0.9983841.jpg
+n01694178/0.002748_nail _ nail_0.8242399.jpg
+n01694178/0.003126_stick insect _ stick insect_0.82023394.jpg
+n01694178/0.003496_stick insect _ stick insect_0.37962556.jpg
+n01694178/0.003864_stick insect _ stick insect_0.6396639.jpg
+n01694178/0.003951_newt _ newt_0.99884206.jpg
+n01694178/0.005673_newt _ newt_0.55519485.jpg
+n01694178/0.009534_stick insect _ stick insect_0.79848045.jpg
+n01694178/0.012280_cliff _ cliff_0.6830836.jpg
+n01694178/0.017967_American alligator _ American alligator_0.94049776.jpg
+n01694178/0.023778_American alligator _ American alligator_0.9740103.jpg
+n01694178/0.026236_agama _ agama_0.9904011.jpg
+n01694178/0.029526_grasshopper _ grasshopper_0.9869717.jpg
+n01694178/0.034208_white-headed capuchin _ white-headed capuchin_0.5490923.jpg
+n01694178/0.035426_green iguana _ American bullfrog_0.7243596.jpg
+n01694178/0.100340_green iguana _ green iguana_0.8467482.jpg
+n01698640/0.000146_lighthouse _ lighthouse_0.8453865.jpg
+n01698640/0.001164_armadillo _ armadillo_0.8149501.jpg
+n01698640/0.004213_snowplow _ agama_0.47418067.jpg
+n01698640/0.004397_viaduct _ viaduct_0.90164524.jpg
+n01698640/0.004909_lynx _ lynx_0.9042063.jpg
+n01698640/0.008343_spatula _ spatula_0.6910665.jpg
+n01698640/0.008951_great egret _ great egret_0.63200873.jpg
+n01698640/0.009843_stingray _ stingray_0.7859821.jpg
+n01698640/0.009927_hummingbird _ fox squirrel_0.50712025.jpg
+n01698640/0.013995_skunk _ jellyfish_0.53704363.jpg
+n01698640/0.020996_obelisk _ obelisk_0.9504743.jpg
+n01698640/0.040331_skunk _ mongoose_0.5351547.jpg
+n01698640/0.044736_green iguana _ green iguana_0.91149944.jpg
+n01698640/0.047362_shipwreck _ shipwreck_0.88932455.jpg
+n01735189/0.000011_sleeping bag _ sleeping bag_0.8492054.jpg
+n01735189/0.000240_chain _ chain_0.9800094.jpg
+n01735189/0.000310_green iguana _ American alligator_0.92929065.jpg
+n01735189/0.000354_stingray _ stingray_0.927248.jpg
+n01735189/0.000436_centipede _ centipede_0.9968951.jpg
+n01735189/0.001202_chain _ chain_0.6497342.jpg
+n01735189/0.001303_marmot _ marmot_0.56570065.jpg
+n01735189/0.001400_wheelbarrow _ wheelbarrow_0.65880615.jpg
+n01735189/0.002462_grasshopper _ grasshopper_0.9777364.jpg
+n01735189/0.003845_unicycle _ unicycle_0.5543532.jpg
+n01735189/0.004046_chain _ chain_0.99507856.jpg
+n01735189/0.005024_American bullfrog _ American bullfrog_0.9326765.jpg
+n01735189/0.007564_newt _ newt_0.97328395.jpg
+n01735189/0.009996_sandal _ starfish_0.6638168.jpg
+n01735189/0.014910_stethoscope _ stethoscope_0.99717253.jpg
+n01735189/0.039361_nail _ nail_0.99643624.jpg
+n01770081/0.000016_soap dispenser _ soap dispenser_0.6874527.jpg
+n01770081/0.000018_drumstick _ syringe_0.75101477.jpg
+n01770081/0.000023_mitten _ mitten_0.9282218.jpg
+n01770081/0.000044_pretzel _ pretzel_0.91397434.jpg
+n01770081/0.000066_cucumber _ cucumber_0.9107079.jpg
+n01770081/0.000079_shovel _ shovel_0.5408981.jpg
+n01770081/0.000277_bee _ bee_0.9052856.jpg
+n01770081/0.000300_washing machine _ washing machine_0.7587492.jpg
+n01770081/0.000640_fox squirrel _ fox squirrel_0.9380582.jpg
+n01770081/0.001128_sundial _ sundial_0.9337015.jpg
+n01770081/0.001241_apron _ apron_0.96202874.jpg
+n01770081/0.003000_sleeping bag _ sleeping bag_0.48120096.jpg
+n01770081/0.039610_sundial _ sundial_0.63450813.jpg
+n01770393/0.000022_manhole cover _ manhole cover_0.68376017.jpg
+n01770393/0.000686_goblet _ goblet_0.92868346.jpg
+n01770393/0.000792_shovel _ shovel_0.96331006.jpg
+n01770393/0.001002_manhole cover _ manhole cover_0.5470209.jpg
+n01770393/0.001799_stick insect _ stick insect_0.69279855.jpg
+n01770393/0.002022_rhinoceros beetle _ rhinoceros beetle_0.99646664.jpg
+n01770393/0.002348_cockroach _ cockroach_0.43258947.jpg
+n01770393/0.003706_goblet _ goblet_0.83234644.jpg
+n01770393/0.006472_centipede _ centipede_0.8411603.jpg
+n01770393/0.006511_revolver _ revolver_0.9992781.jpg
+n01770393/0.007065_candle _ candle_0.81186223.jpg
+n01770393/0.007448_ant _ apron_0.9163005.jpg
+n01770393/0.007693_tarantula _ tarantula_0.9353286.jpg
+n01770393/0.011463_nail _ nail_0.83101946.jpg
+n01770393/0.013962_chameleon _ crayfish_0.39294547.jpg
+n01770393/0.015062_American bullfrog _ harvestman_0.56707484.jpg
+n01770393/0.017128_tarantula _ tarantula_0.85020137.jpg
+n01770393/0.031815_rhinoceros beetle _ rhinoceros beetle_0.66567284.jpg
+n01770393/0.044347_nail _ nail_0.99494535.jpg
+n01770393/0.068491_tarantula _ tarantula_0.41650978.jpg
+n01774750/0.002519_flatworm _ flatworm_0.39135623.jpg
+n01774750/0.002750_nail _ nail_0.6409973.jpg
+n01774750/0.002880_porcupine _ porcupine_0.61652285.jpg
+n01774750/0.007114_piggy bank _ ocarina_0.4678722.jpg
+n01774750/0.009699_wheelbarrow _ wheelbarrow_0.5550627.jpg
+n01774750/0.014658_newt _ garter snake_0.77132547.jpg
+n01774750/0.019663_weevil _ weevil_0.95699865.jpg
+n01774750/0.022800_ant _ wheelbarrow_0.38221946.jpg
+n01784675/0.001360_armadillo _ cowboy boot_0.7723435.jpg
+n01784675/0.001519_cowboy boot _ mitten_0.88126636.jpg
+n01784675/0.005264_nail _ nail_0.76191866.jpg
+n01784675/0.005860_washing machine _ washing machine_0.85259414.jpg
+n01784675/0.007829_washing machine _ washing machine_0.64061356.jpg
+n01784675/0.012113_stick insect _ stick insect_0.2669813.jpg
+n01784675/0.022783_toaster _ toaster_0.670841.jpg
+n01784675/0.024072_broom _ broom_0.57926965.jpg
+n01784675/0.026230_acorn _ tarantula_0.5526949.jpg
+n01784675/0.027853_syringe _ syringe_0.9584382.jpg
+n01784675/0.043567_chain _ chain_0.8992529.jpg
+n01784675/0.064778_garter snake _ garter snake_0.82253206.jpg
+n01819313/0.000304_flagpole _ flagpole_0.7454756.jpg
+n01819313/0.000359_barn _ barn_0.50658125.jpg
+n01819313/0.000405_flagpole _ flagpole_0.9987846.jpg
+n01819313/0.000596_reel _ reel_0.68097544.jpg
+n01819313/0.002068_wheelbarrow _ sundial_0.35720834.jpg
+n01819313/0.005540_great egret _ great egret_0.7512564.jpg
+n01819313/0.007242_German Shepherd Dog _ German Shepherd Dog_0.5109529.jpg
+n01819313/0.010812_obelisk _ flagpole_0.95434105.jpg
+n01819313/0.011173_lynx _ lynx_0.65060157.jpg
+n01819313/0.012739_flagpole _ flagpole_0.7593635.jpg
+n01819313/0.014413_toucan _ custard apple_0.8698185.jpg
+n01819313/0.014482_bow _ bow_0.76738584.jpg
+n01819313/0.017295_flagpole _ flagpole_0.46164024.jpg
+n01819313/0.026168_baboon _ pelican_0.8532502.jpg
+n01819313/0.053742_koala _ koala_0.98647016.jpg
+n01820546/0.000083_suspension bridge _ suspension bridge_0.471589.jpg
+n01820546/0.000288_bow _ tank_0.4417527.jpg
+n01820546/0.000713_pelican _ toucan_0.62030125.jpg
+n01820546/0.002013_porcupine _ American alligator_0.6422722.jpg
+n01820546/0.002645_mosque _ mosque_0.8136362.jpg
+n01820546/0.002886_sulphur-crested cockatoo _ sulphur-crested cockatoo_0.7508793.jpg
+n01820546/0.002958_American robin _ American robin_0.9531138.jpg
+n01820546/0.003767_fox squirrel _ fox squirrel_0.82480466.jpg
+n01820546/0.003921_balloon _ balloon_0.33238697.jpg
+n01820546/0.004653_cliff _ cliff_0.977003.jpg
+n01820546/0.006419_broom _ cliff_0.6384485.jpg
+n01820546/0.007017_submarine _ submarine_0.80801576.jpg
+n01820546/0.013747_bow _ reel_0.67707646.jpg
+n01820546/0.015309_acorn _ acorn_0.56379163.jpg
+n01820546/0.021666_spider web _ spider web_0.6693071.jpg
+n01820546/0.023210_sulphur-crested cockatoo _ sulphur-crested cockatoo_0.9123698.jpg
+n01820546/0.032777_white-headed capuchin _ white-headed capuchin_0.93299425.jpg
+n01820546/0.039148_submarine _ submarine_0.7848518.jpg
+n01820546/0.046062_airliner _ hummingbird_0.7823655.jpg
+n01833805/0.000073_wheelbarrow _ wheelbarrow_0.7914403.jpg
+n01833805/0.000091_acorn _ acorn_0.9304406.jpg
+n01833805/0.000299_fountain _ fountain_0.5207804.jpg
+n01833805/0.000344_tank _ tank_0.96980345.jpg
+n01833805/0.000936_balance beam _ balance beam_0.8597726.jpg
+n01833805/0.001047_mantis _ mantis_0.7844702.jpg
+n01833805/0.001187_balloon _ balloon_0.61939764.jpg
+n01833805/0.001711_duck _ duck_0.9089843.jpg
+n01833805/0.002027_sandal _ sandal_0.67628366.jpg
+n01833805/0.002032_acorn _ acorn_0.75143075.jpg
+n01833805/0.002654_mantis _ agama_0.33562884.jpg
+n01833805/0.003464_snail _ snail_0.9325398.jpg
+n01833805/0.008882_ant _ cucumber_0.56126803.jpg
+n01833805/0.010963_toucan _ toucan_0.8603314.jpg
+n01833805/0.011247_koala _ koala_0.99391985.jpg
+n01833805/0.013102_flagpole _ flagpole_0.52012116.jpg
+n01833805/0.014525_fox squirrel _ toucan_0.806804.jpg
+n01833805/0.016600_broom _ broom_0.82735187.jpg
+n01833805/0.019759_American black bear _ American black bear_0.9154541.jpg
+n01833805/0.021219_agama _ agama_0.91145283.jpg
+n01843383/0.002231_flagpole _ flagpole_0.8375992.jpg
+n01843383/0.005821_flagpole _ water tower_0.31263992.jpg
+n01843383/0.007709_white-headed capuchin _ white-headed capuchin_0.997982.jpg
+n01843383/0.008132_goldfinch _ goldfinch_0.9013999.jpg
+n01843383/0.010804_goldfinch _ goldfinch_0.78155035.jpg
+n01843383/0.015201_lorikeet _ lorikeet_0.9921868.jpg
+n01843383/0.021952_baboon _ tarantula_0.683829.jpg
+n01843383/0.027724_bald eagle _ bald eagle_0.46718633.jpg
+n01843383/0.045275_lorikeet _ lorikeet_0.99143547.jpg
+n01843383/0.070147_hummingbird _ custard apple_0.589765.jpg
+n01847000/0.000014_bow _ bow_0.83042914.jpg
+n01847000/0.000020_red fox _ red fox_0.9659681.jpg
+n01847000/0.000045_submarine _ submarine_0.97109455.jpg
+n01847000/0.000054_lighthouse _ lighthouse_0.5699448.jpg
+n01847000/0.000074_koala _ koala_0.5977186.jpg
+n01847000/0.000123_American black bear _ American black bear_0.89490104.jpg
+n01847000/0.000232_stingray _ stingray_0.96067494.jpg
+n01847000/0.000344_parking meter _ parking meter_0.7262306.jpg
+n01847000/0.000496_stingray _ stingray_0.4717271.jpg
+n01847000/0.001580_American bullfrog _ American bullfrog_0.5366364.jpg
+n01847000/0.001748_tricycle _ balance beam_0.5757523.jpg
+n01847000/0.005031_nail _ nail_0.98579454.jpg
+n01847000/0.008729_goose _ goose_0.9998313.jpg
+n01847000/0.059321_oystercatcher _ oystercatcher_0.9991357.jpg
+n01855672/0.000063_limousine _ limousine_0.9911773.jpg
+n01855672/0.000068_parking meter _ parking meter_0.8407425.jpg
+n01855672/0.000183_sundial _ sundial_0.9148393.jpg
+n01855672/0.000269_balloon _ torch_0.81267613.jpg
+n01855672/0.000283_lighthouse _ lighthouse_0.96244323.jpg
+n01855672/0.000285_doormat _ doormat_0.9662044.jpg
+n01855672/0.000325_bubble _ parking meter_0.73725486.jpg
+n01855672/0.000374_limousine _ limousine_0.6364438.jpg
+n01855672/0.000682_limousine _ limousine_0.87731427.jpg
+n01855672/0.001065_umbrella _ umbrella_0.49135885.jpg
+n01855672/0.001084_sundial _ flagpole_0.8951959.jpg
+n01855672/0.001251_unicycle _ unicycle_0.77218366.jpg
+n01855672/0.001312_cliff _ cliff_0.9917277.jpg
+n01855672/0.001312_leafhopper _ leafhopper_0.4746087.jpg
+n01855672/0.001415_parking meter _ garbage truck_0.6696335.jpg
+n01855672/0.002634_rocking chair _ rocking chair_0.5451018.jpg
+n01855672/0.002831_unicycle _ unicycle_0.7424488.jpg
+n01855672/0.003539_sea lion _ sea lion_0.9783409.jpg
+n01855672/0.004789_skunk _ skunk_0.8446201.jpg
+n01882714/0.001952_vulture _ vulture_0.6867011.jpg
+n01882714/0.011279_skunk _ skunk_0.6453746.jpg
+n01882714/0.020506_fox squirrel _ fox squirrel_0.47808895.jpg
+n01882714/0.038399_fox squirrel _ fox squirrel_0.81037104.jpg
+n01882714/0.068951_mushroom _ mushroom_0.6155904.jpg
+n01910747/0.000085_digital clock _ digital clock_0.88629544.jpg
+n01910747/0.000355_ant _ ant_0.8363008.jpg
+n01910747/0.000479_shipwreck _ shipwreck_0.64332414.jpg
+n01910747/0.000602_nail _ nail_0.7360357.jpg
+n01910747/0.000695_stingray _ stingray_0.9999589.jpg
+n01910747/0.001096_sundial _ manhole cover_0.6923908.jpg
+n01910747/0.001306_acorn _ acorn_0.9911344.jpg
+n01910747/0.001530_scorpion _ centipede_0.49828175.jpg
+n01910747/0.002633_bubble _ bubble_0.5215417.jpg
+n01910747/0.002830_bikini _ bikini_0.8433242.JPEG
+n01910747/0.002931_starfish _ starfish_0.99435484.jpg
+n01910747/0.003649_porcupine _ porcupine_0.5650749.jpg
+n01910747/0.005504_hermit crab _ scorpion_0.44447845.jpg
+n01910747/0.013465_duck _ duck_0.8412804.jpg
+n01910747/0.013625_stingray _ stingray_0.86472625.jpg
+n01910747/0.015620_ant _ mushroom_0.30448395.jpg
+n01910747/0.019159_cockroach _ sea lion_0.44982648.jpg
+n01910747/0.036688_sea lion _ sea lion_0.7222806.jpg
+n01914609/0.000499_tarantula _ tarantula_0.96388274.jpg
+n01914609/0.002701_ant _ ant_0.95733875.jpg
+n01914609/0.003364_mushroom _ broccoli_0.26615945.jpg
+n01914609/0.003943_pufferfish _ pufferfish_0.9165737.jpg
+n01914609/0.004026_canoe _ canoe_0.5422193.jpg
+n01914609/0.005108_jellyfish _ jellyfish_0.8742707.jpg
+n01914609/0.005238_snail _ snail_0.32887965.jpg
+n01914609/0.005696_flatworm _ flatworm_0.9985286.jpg
+n01914609/0.005931_jellyfish _ jellyfish_0.9813162.jpg
+n01914609/0.005996_jellyfish _ jellyfish_0.98505026.jpg
+n01914609/0.006025_volcano _ jellyfish_0.70643663.jpg
+n01914609/0.006210_spatula _ spatula_0.42053583.jpg
+n01914609/0.008219_porcupine _ porcupine_0.809149.jpg
+n01914609/0.008766_mushroom _ chain_0.8500203.jpg
+n01914609/0.009158_jellyfish _ jellyfish_0.9186754.jpg
+n01914609/0.009434_flatworm _ flatworm_0.9447166.jpg
+n01914609/0.009894_jellyfish _ jellyfish_0.3944094.jpg
+n01914609/0.010126_volcano _ volcano_0.7564446.jpg
+n01914609/0.010170_tarantula _ tarantula_0.98751336.jpg
+n01914609/0.010771_volcano _ volcano_0.7897937.jpg
+n01924916/0.000071_racket _ racket_0.44895494.jpg
+n01924916/0.000139_snail _ snail_0.99122417.jpg
+n01924916/0.000144_garter snake _ garter snake_0.9956874.jpg
+n01924916/0.000169_nail _ stethoscope_0.94835794.jpg
+n01924916/0.000284_nail _ nail_0.870225.jpg
+n01924916/0.000286_rhinoceros beetle _ rhinoceros beetle_0.64625794.jpg
+n01924916/0.000310_newt _ hermit crab_0.4274667.jpg
+n01924916/0.000433_mantis _ yellow lady's slipper_0.80219066.jpg
+n01924916/0.000447_nail _ nail_0.8960579.jpg
+n01924916/0.000475_garter snake _ garter snake_0.983975.jpg
+n01924916/0.000594_stick insect _ stick insect_0.8154458.jpg
+n01924916/0.000668_agama _ agama_0.79279214.jpg
+n01924916/0.000787_garter snake _ garter snake_0.87539303.jpg
+n01924916/0.000876_drumstick _ drumstick_0.842373.jpg
+n01924916/0.000989_yellow lady's slipper _ yellow lady's slipper_0.7877362.jpg
+n01924916/0.001036_newt _ newt_0.9941174.jpg
+n01924916/0.001050_stick insect _ stick insect_0.8734556.jpg
+n01924916/0.001080_scorpion _ scorpion_0.96454096.jpg
+n01924916/0.001260_flamingo _ jellyfish_0.49150205.jpg
+n01924916/0.001276_garter snake _ garter snake_0.9927134.jpg
+n01944390/0.000016_acorn _ acorn_0.9967608.jpg
+n01944390/0.000031_doormat _ doormat_0.48569053.jpg
+n01944390/0.000278_syringe _ drumstick_0.76223874.jpg
+n01944390/0.000378_dumbbell _ dumbbell_0.72129244.jpg
+n01944390/0.000396_cucumber _ cucumber_0.9756388.jpg
+n01944390/0.000682_green iguana _ green iguana_0.7589624.jpg
+n01944390/0.000719_harvestman _ harvestman_0.9600273.jpg
+n01944390/0.001102_salt shaker _ salt shaker_0.53123605.jpg
+n01944390/0.001105_piggy bank _ doormat_0.68389326.jpg
+n01944390/0.001265_grasshopper _ grasshopper_0.23518653.jpg
+n01944390/0.001304_chain _ bald eagle_0.55927426.jpg
+n01944390/0.003440_toaster _ toaster_0.8202969.jpg
+n01944390/0.003483_lemon _ lemon_0.9611662.jpg
+n01944390/0.004306_fox squirrel _ fox squirrel_0.88656545.jpg
+n01944390/0.004434_shovel _ canoe_0.50621295.jpg
+n01985128/0.000273_bee _ bee_0.7309047.jpg
+n01985128/0.001013_spider web _ spider web_0.9960218.jpg
+n01985128/0.001126_American bullfrog _ American bullfrog_0.7113644.jpg
+n01985128/0.001282_starfish _ starfish_0.629973.jpg
+n01985128/0.001442_washing machine _ washing machine_0.9497685.jpg
+n01985128/0.001668_armadillo _ armadillo_0.33218196.jpg
+n01985128/0.002223_porcupine _ porcupine_0.73620296.jpg
+n01985128/0.002224_chameleon _ chameleon_0.9352007.jpg
+n01985128/0.003101_wheelbarrow _ wheelbarrow_0.4445337.jpg
+n01985128/0.003208_baboon _ bee_0.34832716.jpg
+n01985128/0.004713_newt _ newt_0.6057824.jpg
+n01985128/0.005064_cockroach _ cockroach_0.84834.jpg
+n01985128/0.007291_scorpion _ scorpion_0.8265551.jpg
+n01985128/0.025047_American bullfrog _ hermit crab_0.7044141.jpg
+n01985128/0.032557_grasshopper _ cockroach_0.78481746.jpg
+n01985128/0.052960_scorpion _ scorpion_0.91160715.jpg
+n01985128/0.063294_scorpion _ scorpion_0.91485447.jpg
+n01985128/0.115315_cockroach _ cockroach_0.9632635.jpg
+n01986214/0.000638_stick insect _ stick insect_0.69074017.jpg
+n01986214/0.040327_crayfish _ scorpion_0.69043684.jpg
+n01986214/0.043314_centipede _ centipede_0.73785603.jpg
+n01986214/0.047467_leafhopper _ crayfish_0.461405.jpg
+n01986214/0.141469_crayfish _ crayfish_0.50686246.jpg
+n02007558/0.000803_shipwreck _ shipwreck_0.40811107.jpg
+n02007558/0.001083_shipwreck _ schooner_0.69232327.jpg
+n02007558/0.001233_pelican _ pelican_0.8557502.jpg
+n02007558/0.003736_viaduct _ viaduct_0.4530966.jpg
+n02007558/0.003994_pelican _ pelican_0.8341424.jpg
+n02007558/0.007068_oystercatcher _ submarine_0.8004457.jpg
+n02007558/0.007226_great egret _ great egret_0.7574533.jpg
+n02007558/0.010619_pelican _ pelican_0.95321614.jpg
+n02007558/0.023059_great egret _ oystercatcher_0.7310235.jpg
+n02007558/0.039973_oystercatcher _ hummingbird_0.80330664.jpg
+n02007558/0.044935_great egret _ great egret_0.97162163.jpg
+n02007558/0.047980_great egret _ great egret_0.9944442.jpg
+n02007558/0.048231_oystercatcher _ oystercatcher_0.82038265.jpg
+n02007558/0.076660_great egret _ great egret_0.955995.jpg
+n02009912/0.000039_schooner _ schooner_0.8688918.jpg
+n02009912/0.000075_torch _ torch_0.8809289.jpg
+n02009912/0.000091_suspension bridge _ suspension bridge_0.967498.jpg
+n02009912/0.000101_marimba _ marimba_0.7209178.jpg
+n02009912/0.000129_rocking chair _ rocking chair_0.56228673.jpg
+n02009912/0.000130_lighthouse _ lighthouse_0.96925.jpg
+n02009912/0.000135_bubble _ bubble_0.7699131.jpg
+n02009912/0.000137_flagpole _ flagpole_0.46368343.jpg
+n02009912/0.000166_mosque _ vulture_0.5398045.jpg
+n02009912/0.000367_bubble _ bubble_0.7097405.jpg
+n02009912/0.000401_submarine _ obelisk_0.9914705.jpg
+n02009912/0.000494_shipwreck _ sea lion_0.77311814.jpg
+n02009912/0.000955_rapeseed _ rapeseed_0.98874867.jpg
+n02009912/0.001320_canoe _ canoe_0.9953499.jpg
+n02009912/0.002626_parking meter _ parking meter_0.9170633.jpg
+n02009912/0.002723_sea lion _ shipwreck_0.9560501.jpg
+n02009912/0.002774_obelisk _ lighthouse_0.94550955.jpg
+n02009912/0.004791_sulphur-crested cockatoo _ sulphur-crested cockatoo_0.9260047.jpg
+n02037110/0.001009_sea lion _ sea lion_0.5213877.jpg
+n02037110/0.004295_limousine _ limousine_0.96565586.jpg
+n02051845/0.000124_American black bear _ American black bear_0.37709248.jpg
+n02051845/0.001823_submarine _ submarine_0.9073931.jpg
+n02051845/0.002088_canoe _ canoe_0.3796842.jpg
+n02051845/0.005842_shipwreck _ shipwreck_0.6104582.jpg
+n02051845/0.005908_flagpole _ flagpole_0.46078628.jpg
+n02051845/0.008966_American alligator _ American alligator_0.994975.jpg
+n02051845/0.019805_great egret _ great egret_0.99795794.jpg
+n02051845/0.028443_flagpole _ reel_0.2970605.jpg
+n02051845/0.034955_vulture _ vulture_0.85252583.jpg
+n02051845/0.051447_flagpole _ flagpole_0.89277315.jpg
+n02051845/0.067248_sea lion _ sea lion_0.97270626.jpg
+n02077923/0.001653_bison _ bison_0.5909217.jpg
+n02077923/0.006795_submarine _ submarine_0.87764186.jpg
+n02077923/0.008459_white-headed capuchin _ white-headed capuchin_0.9555503.jpg
+n02077923/0.008898_canoe _ canoe_0.92070776.jpg
+n02077923/0.014615_forklift _ forklift_0.95283836.jpg
+n02077923/0.023296_schooner _ schooner_0.8299117.jpg
+n02077923/0.040113_submarine _ submarine_0.9016915.jpg
+n02077923/0.048972_marmot _ marmot_0.9811779.jpg
+n02085620/0.000108_torch _ torch_0.99950635.jpg
+n02085620/0.000725_jay _ jay_0.9132185.jpg
+n02085620/0.002293_spatula _ spatula_0.698108.JPEG
+n02085620/0.002549_piggy bank _ piggy bank_0.9250596.jpg
+n02099601/0.000203_submarine _ barn_0.9821721.jpg
+n02099601/0.000483_sea lion _ sea lion_0.8658291.jpg
+n02099601/0.002250_marmot _ marmot_0.86775047.jpg
+n02099601/0.003187_baboon _ baboon_0.47995305.jpg
+n02106550/0.000868_unicycle _ candle_0.20245543.jpg
+n02106550/0.001067_unicycle _ accordion_0.7546428.jpg
+n02106550/0.001567_Chihuahua _ Chihuahua_0.79619443.jpg
+n02106550/0.003612_Chihuahua _ flatworm_0.68835723.jpg
+n02106550/0.006359_sea lion _ white-headed capuchin_0.1622368.jpg
+n02106550/0.006382_German Shepherd Dog _ German Shepherd Dog_0.97346985.jpg
+n02106550/0.016381_Chihuahua _ Chihuahua_0.98828596.jpg
+n02106662/0.001572_broom _ shipwreck_0.54575336.jpg
+n02106662/0.002529_volcano _ volcano_0.6127515.JPEG
+n02106662/0.003718_lion _ lion_0.87837225.jpg
+n02110958/0.000425_bikini _ shipwreck_0.7094485.jpg
+n02110958/0.001009_couch _ billiard table_0.35273743.jpg
+n02110958/0.004185_volleyball _ volleyball_0.30580896.jpg
+n02110958/0.005971_jack-o'-lantern _ bubble_0.8746354.jpg
+n02110958/0.009489_Christmas stocking _ Christmas stocking_0.6219006.jpg
+n02119022/0.000235_doormat _ weevil_0.41400772.jpg
+n02119022/0.000342_shipwreck _ shipwreck_0.9492132.jpg
+n02119022/0.001577_jeep _ jeep_0.688131.jpg
+n02119022/0.002580_castle _ obelisk_0.2983246.jpg
+n02119022/0.002818_Chihuahua _ Chihuahua_0.62628245.jpg
+n02119022/0.003707_limousine _ limousine_0.814697.jpg
+n02119022/0.005944_lynx _ tricycle_0.24039443.jpg
+n02119022/0.007053_washing machine _ bow_0.14798392.jpg
+n02119022/0.007793_fountain _ fountain_0.96815073.jpg
+n02119022/0.016469_bison _ bison_0.22602387.jpg
+n02119022/0.016631_teddy bear _ toaster_0.29297584.jpg
+n02119022/0.017060_mongoose _ mongoose_0.10924057.jpg
+n02119022/0.020987_mongoose _ mongoose_0.7612519.jpg
+n02119022/0.026136_mongoose _ mongoose_0.64671314.jpg
+n02123394/0.000101_pug _ pug_0.9367235.jpg
+n02123394/0.000224_American black bear _ American black bear_0.99721706.jpg
+n02123394/0.000771_mushroom _ mushroom_0.7977075.jpg
+n02123394/0.001789_fox squirrel _ fox squirrel_0.6475582.jpg
+n02123394/0.002125_lynx _ lynx_0.99368757.jpg
+n02123394/0.002436_lynx _ white-headed capuchin_0.93957245.jpg
+n02123394/0.002473_cottontail rabbit _ cottontail rabbit_0.74483246.jpg
+n02123394/0.004061_accordion _ accordion_0.9930513.jpg
+n02123394/0.005751_teddy bear _ teddy bear_0.9711268.jpg
+n02123394/0.007824_African bush elephant _ African bush elephant_0.5613998.jpg
+n02123394/0.008586_feather boa _ feather boa_0.27436596.jpg
+n02123394/0.011430_cottontail rabbit _ Chihuahua_0.73364097.jpg
+n02123394/0.013410_obelisk _ fountain_0.3968537.jpg
+n02123394/0.015549_fox squirrel _ fox squirrel_0.71372616.jpg
+n02123394/0.022268_lynx _ lynx_0.9788048.jpg
+n02127052/0.000108_canoe _ tricycle_0.7666235.jpg
+n02127052/0.000114_wheelbarrow _ wheelbarrow_0.9893155.jpg
+n02127052/0.000126_rocking chair _ wheelbarrow_0.94533163.jpg
+n02127052/0.000131_barn _ barn_0.40952817.jpg
+n02127052/0.000171_sundial _ sundial_0.9788093.jpg
+n02127052/0.000530_red fox _ red fox_0.90997094.jpg
+n02127052/0.000771_armadillo _ mongoose_0.66647255.jpg
+n02127052/0.000779_suspension bridge _ suspension bridge_0.69638765.jpg
+n02127052/0.000977_barn _ fountain_0.5399725.jpg
+n02127052/0.000984_red fox _ mongoose_0.96597713.jpg
+n02127052/0.001136_red fox _ red fox_0.99059707.jpg
+n02127052/0.001530_sleeping bag _ sleeping bag_0.52555543.jpg
+n02127052/0.001763_wheelbarrow _ marimba_0.4503525.jpg
+n02127052/0.001882_American black bear _ American black bear_0.954923.jpg
+n02127052/0.001919_rocking chair _ rocking chair_0.41449538.jpg
+n02127052/0.003261_snowmobile _ snowmobile_0.45347837.jpg
+n02127052/0.003270_red fox _ red fox_0.99601483.jpg
+n02127052/0.010809_white-headed capuchin _ koala_0.9157999.jpg
+n02127052/0.015080_red fox _ red fox_0.9869717.jpg
+n02127052/0.016939_syringe _ stick insect_0.6121654.jpg
+n02129165/0.001333_pug _ Chihuahua_0.83134824.jpg
+n02129165/0.002043_Chihuahua _ crayfish_0.45529386.jpg
+n02129165/0.003264_cliff _ cliff_0.79319686.jpg
+n02129165/0.006606_Chihuahua _ Chihuahua_0.90341926.jpg
+n02129165/0.019520_baboon _ porcupine_0.73696774.jpg
+n02129165/0.019686_pug _ pug_0.45723695.jpg
+n02129165/0.025140_skunk _ quill_0.69991046.jpg
+n02129165/0.051037_red fox _ red fox_0.948242.jpg
+n02129165/0.083635_African bush elephant _ African bush elephant_0.9823679.jpg
+n02133161/0.000005_red fox _ red fox_0.99454087.jpg
+n02133161/0.002064_parachute _ parachute_0.37325948.jpg
+n02133161/0.005276_bikini _ umbrella_0.8635429.JPEG
+n02133161/0.018109_shovel _ umbrella_0.30274153.jpg
+n02133161/0.032474_rocking chair _ rocking chair_0.8151106.jpg
+n02133161/0.035914_red fox _ red fox_0.56868994.jpg
+n02137549/0.000220_shovel _ shipwreck_0.8533985.jpg
+n02137549/0.000410_shovel _ tricycle_0.8405989.jpg
+n02137549/0.001051_red fox _ red fox_0.99925584.jpg
+n02137549/0.002862_armadillo _ armadillo_0.9974267.jpg
+n02137549/0.003464_oystercatcher _ oystercatcher_0.48750854.jpg
+n02137549/0.005300_armadillo _ armadillo_0.68983227.jpg
+n02137549/0.007744_sleeping bag _ sleeping bag_0.90711874.jpg
+n02137549/0.010033_barn _ mosque_0.37391457.jpg
+n02137549/0.028894_red fox _ American black bear_0.6976542.jpg
+n02137549/0.083703_red fox _ lion_0.73088646.jpg
+n02137549/0.100859_red fox _ red fox_0.9570922.jpg
+n02165456/0.000016_drumstick _ drumstick_0.8975115.jpg
+n02165456/0.000018_envelope _ envelope_0.97718245.jpg
+n02165456/0.000040_drumstick _ drumstick_0.6083781.jpg
+n02165456/0.000041_mushroom _ mushroom_0.9046747.jpg
+n02165456/0.000052_bubble _ bubble_0.9994578.jpg
+n02165456/0.000181_hermit crab _ hermit crab_0.9566013.jpg
+n02165456/0.000250_acorn _ acorn_0.9962872.jpg
+n02165456/0.000316_nail _ nail_0.9595983.jpg
+n02165456/0.000477_toaster _ toaster_0.52231354.jpg
+n02165456/0.000555_banana _ banana_0.60181373.jpg
+n02165456/0.000576_cowboy boot _ cowboy boot_0.54690236.jpg
+n02165456/0.000827_quill _ lighter_0.38006324.jpg
+n02165456/0.000846_piggy bank _ piggy bank_0.724852.jpg
+n02165456/0.001072_American robin _ American robin_0.78346276.jpg
+n02165456/0.001175_drumstick _ drumstick_0.6874599.jpg
+n02165456/0.001514_acorn _ hermit crab_0.74090546.jpg
+n02165456/0.002693_acorn _ acorn_0.70119995.jpg
+n02165456/0.002784_maraca _ chain_0.72288877.jpg
+n02165456/0.003093_spider web _ spider web_0.86256576.jpg
+n02165456/0.003759_hockey puck _ hockey puck_0.9189106.jpg
+n02174001/0.001067_shovel _ chest_0.70329875.jpg
+n02174001/0.003069_ant _ ant_0.976311.jpg
+n02174001/0.005467_cockroach _ cockroach_0.99639076.jpg
+n02174001/0.046898_cockroach _ cockroach_0.9709179.jpg
+n02174001/0.082063_weevil _ weevil_0.40964037.jpg
+n02177972/0.008504_scorpion _ scorpion_0.94997025.JPEG
+n02190166/0.000050_monarch butterfly _ monarch butterfly_0.76386887.jpg
+n02190166/0.000065_crayfish _ crayfish_0.93404657.jpg
+n02190166/0.000072_bow tie _ bow tie_0.42511675.jpg
+n02190166/0.000073_ant _ ant_0.98338693.jpg
+n02190166/0.000079_white-headed capuchin _ tarantula_0.93068033.jpg
+n02190166/0.000101_rotary dial telephone _ rotary dial telephone_0.91193247.jpg
+n02190166/0.000126_dragonfly _ dragonfly_0.5868992.jpg
+n02190166/0.000154_American bullfrog _ American bullfrog_0.7118879.jpg
+n02190166/0.000201_weevil _ ant_0.7874611.jpg
+n02190166/0.000217_agama _ agama_0.6665905.jpg
+n02190166/0.000297_spatula _ spatula_0.8963955.jpg
+n02190166/0.000308_envelope _ envelope_0.9393841.jpg
+n02190166/0.000647_goldfinch _ yellow lady's slipper_0.9152238.jpg
+n02190166/0.000676_washing machine _ washing machine_0.54756665.jpg
+n02190166/0.000800_jay _ jay_0.99576783.jpg
+n02190166/0.001046_banana _ ant_0.89661866.jpg
+n02190166/0.001372_tarantula _ tarantula_0.9734361.jpg
+n02190166/0.002212_cockroach _ pretzel_0.54504234.jpg
+n02190166/0.002839_cockroach _ hermit crab_0.90364236.jpg
+n02190166/0.007230_scorpion _ scorpion_0.29147017.jpg
+n02206856/0.000006_bald eagle _ bald eagle_0.9928185.jpg
+n02206856/0.000016_organ _ organ_0.99394095.jpg
+n02206856/0.000022_harvestman _ harvestman_0.7818696.jpg
+n02206856/0.000029_washing machine _ washing machine_0.9313738.jpg
+n02206856/0.000034_shovel _ shovel_0.99033177.jpg
+n02206856/0.000049_drumstick _ drumstick_0.9095357.jpg
+n02206856/0.000051_washing machine _ washing machine_0.69209635.jpg
+n02206856/0.000056_spatula _ spatula_0.757229.jpg
+n02206856/0.000063_syringe _ syringe_0.63056356.jpg
+n02206856/0.000068_reel _ toaster_0.70773184.jpg
+n02206856/0.000071_duck _ duck_0.95757425.jpg
+n02206856/0.000077_beaker _ beaker_0.8786496.jpg
+n02206856/0.000081_soap dispenser _ soap dispenser_0.98133034.jpg
+n02206856/0.000087_scorpion _ dumbbell_0.41805398.jpg
+n02206856/0.000131_chain _ chain_0.55035037.jpg
+n02206856/0.000137_cockroach _ cockroach_0.5365392.jpg
+n02206856/0.000635_garter snake _ garter snake_0.66586787.jpg
+n02206856/0.000749_skunk _ garter snake_0.6316181.jpg
+n02206856/0.001635_skunk _ skunk_0.9947642.jpg
+n02219486/0.000005_salt shaker _ salt shaker_0.9521589.jpg
+n02219486/0.000009_nail _ nail_0.9998646.jpg
+n02219486/0.000033_volleyball _ racket_0.8654846.jpg
+n02219486/0.000042_manhole cover _ manhole cover_0.700566.jpg
+n02219486/0.000057_cliff _ cliff_0.9933183.jpg
+n02219486/0.000065_chameleon _ custard apple_0.8238975.jpg
+n02219486/0.000106_lighter _ lighter_0.9914068.jpg
+n02219486/0.000161_pretzel _ pretzel_0.9938315.jpg
+n02219486/0.000267_hair dryer _ hair dryer_0.6883118.jpg
+n02219486/0.000289_harvestman _ harvestman_0.9737299.jpg
+n02219486/0.000330_acorn _ acorn_0.7890171.jpg
+n02219486/0.000403_quill _ quill_0.9981078.jpg
+n02219486/0.000523_wheelbarrow _ washing machine_0.34759158.jpg
+n02219486/0.001020_garter snake _ garter snake_0.85132945.jpg
+n02226429/0.000042_shovel _ shovel_0.9584587.jpg
+n02226429/0.000067_white-headed capuchin _ white-headed capuchin_0.7011014.jpg
+n02226429/0.000108_stick insect _ stick insect_0.99961406.jpg
+n02226429/0.000258_broom _ doormat_0.46181747.jpg
+n02226429/0.000275_wheelbarrow _ tricycle_0.5235578.jpg
+n02226429/0.000284_newt _ newt_0.99039674.jpg
+n02226429/0.000308_shovel _ shovel_0.82251006.jpg
+n02226429/0.000384_revolver _ koala_0.5644869.jpg
+n02226429/0.000629_marmot _ marmot_0.6701111.jpg
+n02226429/0.000679_sea lion _ sea lion_0.6302166.jpg
+n02226429/0.000720_starfish _ starfish_0.2580172.jpg
+n02226429/0.000819_chain _ chain_0.67087233.jpg
+n02226429/0.000882_beaker _ beaker_0.9005565.jpg
+n02226429/0.000982_clothes iron _ clothes iron_0.87764204.jpg
+n02226429/0.001237_weevil _ weevil_0.99676573.jpg
+n02226429/0.001425_agama _ chameleon_0.81002307.jpg
+n02226429/0.001442_scorpion _ scorpion_0.5373858.jpg
+n02226429/0.001516_chameleon _ chameleon_0.8968661.jpg
+n02226429/0.002318_goblet _ goblet_0.953607.jpg
+n02226429/0.003804_armadillo _ armadillo_0.5353782.jpg
+n02231487/0.000773_doormat _ doormat_0.70757264.jpg
+n02231487/0.002081_lion _ mushroom_0.5866441.jpg
+n02231487/0.002479_mantis _ mantis_0.7209142.jpg
+n02231487/0.002768_marmot _ marmot_0.8145526.jpg
+n02231487/0.003038_acorn _ acorn_0.99984145.jpg
+n02231487/0.003301_custard apple _ custard apple_0.8852721.jpg
+n02231487/0.003977_sulphur-crested cockatoo _ sulphur-crested cockatoo_0.9520096.jpg
+n02231487/0.005626_custard apple _ toucan_0.5378241.jpg
+n02231487/0.012791_sundial _ sundial_0.97112423.jpg
+n02231487/0.014099_cliff _ cliff_0.95654356.jpg
+n02231487/0.020646_sleeping bag _ sleeping bag_0.9436307.jpg
+n02231487/0.025448_sleeping bag _ sleeping bag_0.8627669.jpg
+n02233338/0.000690_washing machine _ washing machine_0.97204584.jpg
+n02233338/0.001006_agama _ agama_0.3857897.jpg
+n02233338/0.001359_breastplate _ breastplate_0.83124155.jpg
+n02233338/0.001383_chest _ chest_0.8189788.jpg
+n02233338/0.001384_sundial _ sundial_0.562532.jpg
+n02233338/0.002151_toaster _ toaster_0.5270496.jpg
+n02233338/0.004122_shipwreck _ shipwreck_0.68215674.jpg
+n02233338/0.004842_ant _ ant_0.9996637.jpg
+n02233338/0.007107_shovel _ shovel_0.5016998.jpg
+n02233338/0.008421_stick insect _ custard apple_0.7262445.jpg
+n02233338/0.011326_syringe _ syringe_0.9719034.jpg
+n02233338/0.011740_doormat _ doormat_0.3749371.jpg
+n02233338/0.017296_bow _ bow_0.58767.jpg
+n02236044/0.000063_rotary dial telephone _ rotary dial telephone_0.59736115.jpg
+n02236044/0.000189_newt _ newt_0.99928963.jpg
+n02236044/0.000196_shovel _ umbrella_0.5735567.jpg
+n02236044/0.000327_mushroom _ mushroom_0.5032964.jpg
+n02236044/0.000373_doormat _ doormat_0.533851.jpg
+n02236044/0.000612_lemon _ lemon_0.9243652.jpg
+n02236044/0.000654_goblet _ rotary dial telephone_0.8863768.jpg
+n02236044/0.000985_cottontail rabbit _ cottontail rabbit_0.88570297.jpg
+n02236044/0.001023_koala _ koala_0.68833894.jpg
+n02236044/0.001222_chain _ chain_0.58766335.jpg
+n02236044/0.001481_baseball player _ baseball player_0.56238174.jpg
+n02236044/0.001522_teddy bear _ teddy bear_0.5848983.jpg
+n02236044/0.001535_sundial _ sundial_0.86245567.jpg
+n02236044/0.001768_reel _ reel_0.9064634.jpg
+n02236044/0.002081_porcupine _ tarantula_0.5335841.jpg
+n02236044/0.002176_shovel _ bow_0.6421433.jpg
+n02236044/0.002401_beaker _ beaker_0.9025406.jpg
+n02236044/0.002463_soap dispenser _ soap dispenser_0.9616287.jpg
+n02236044/0.002721_garter snake _ garter snake_0.3560631.jpg
+n02236044/0.006896_stick insect _ stick insect_0.9999193.jpg
+n02259212/0.000204_cockroach _ cockroach_0.9738962.jpg
+n02259212/0.000209_mongoose _ mongoose_0.54407626.jpg
+n02259212/0.000645_lemon _ lemon_0.83182883.jpg
+n02259212/0.000903_bubble _ bubble_0.91013885.jpg
+n02259212/0.001663_cockroach _ cockroach_0.9977585.jpg
+n02259212/0.001931_nail _ nail_0.9226233.jpg
+n02259212/0.005114_white-headed capuchin _ stick insect_0.6699206.jpg
+n02259212/0.005982_ant _ ant_0.582867.jpg
+n02268443/0.000119_sleeping bag _ sleeping bag_0.94759923.jpg
+n02268443/0.000218_cliff _ cliff_0.7630821.jpg
+n02268443/0.000442_starfish _ starfish_0.6854999.jpg
+n02268443/0.000512_breastplate _ breastplate_0.57102543.jpg
+n02268443/0.000520_suspension bridge _ cliff_0.78678775.jpg
+n02268443/0.001434_harvestman _ harvestman_0.56833464.jpg
+n02268443/0.001905_white-headed capuchin _ white-headed capuchin_0.79200536.jpg
+n02268443/0.002352_sea lion _ sea lion_0.70494014.jpg
+n02268443/0.002730_snowmobile _ bison_0.65117204.jpg
+n02268443/0.003474_sea lion _ sea lion_0.87444496.jpg
+n02268443/0.004131_cottontail rabbit _ baboon_0.49021345.jpg
+n02268443/0.017090_rhinoceros beetle _ rhinoceros beetle_0.94990283.jpg
+n02268443/0.017241_stick insect _ stick insect_0.94647247.jpg
+n02268443/0.027323_American bullfrog _ American bullfrog_0.90743375.jpg
+n02268443/0.045066_syringe _ syringe_0.6418966.jpg
+n02268443/0.072818_fly _ harvestman_0.8133398.jpg
+n02279972/0.000028_green iguana _ green iguana_0.8248079.jpg
+n02279972/0.000036_doormat _ doormat_0.8057074.jpg
+n02279972/0.000047_airliner _ airliner_0.935392.jpg
+n02279972/0.000112_washing machine _ washing machine_0.48156932.jpg
+n02279972/0.000146_red fox _ red fox_0.6082623.jpg
+n02279972/0.000154_apron _ apron_0.71352774.jpg
+n02279972/0.000197_water tower _ flagpole_0.914301.jpg
+n02279972/0.000204_sundial _ sundial_0.8198975.jpg
+n02279972/0.000228_flagpole _ water tower_0.4781149.jpg
+n02279972/0.000566_ocarina _ ocarina_0.96747464.jpg
+n02279972/0.000576_apron _ apron_0.7661352.jpg
+n02279972/0.000831_bald eagle _ bald eagle_0.8935817.jpg
+n02279972/0.000894_balloon _ balloon_0.4366478.jpg
+n02279972/0.002842_mongoose _ mongoose_0.73855615.jpg
+n02279972/0.005604_wheelbarrow _ wheelbarrow_0.6669105.jpg
+n02279972/0.008698_box turtle _ box turtle_0.54172635.jpg
+n02279972/0.046802_spider web _ spider web_0.9369361.jpg
+n02280649/0.000088_tricycle _ tricycle_0.5384466.jpg
+n02280649/0.000391_great egret _ great egret_0.96343464.jpg
+n02280649/0.000453_lighter _ lighter_0.51771784.jpg
+n02280649/0.000580_cowboy boot _ red fox_0.57376.jpg
+n02280649/0.001213_wheelbarrow _ wheelbarrow_0.7342413.jpg
+n02280649/0.001381_manhole cover _ manhole cover_0.642143.jpg
+n02280649/0.002191_syringe _ syringe_0.7693539.jpg
+n02280649/0.002382_washing machine _ tank_0.35507554.jpg
+n02280649/0.013501_canoe _ sandal_0.2815767.jpg
+n02280649/0.015652_cucumber _ cucumber_0.41160724.jpg
+n02280649/0.035942_stingray _ jellyfish_0.556321.jpg
+n02280649/0.055421_clothes iron _ nail_0.5826089.jpg
+n02281787/0.000028_cockroach _ cockroach_0.95249456.jpg
+n02281787/0.000030_beaker _ beaker_0.7503812.jpg
+n02281787/0.000059_cockroach _ cockroach_0.98169655.jpg
+n02281787/0.000104_wheelbarrow _ wheelbarrow_0.9810721.jpg
+n02281787/0.000112_snail _ snail_0.60711867.jpg
+n02281787/0.000212_lighter _ lighter_0.7358071.jpg
+n02281787/0.000213_reel _ reel_0.65601254.jpg
+n02281787/0.000215_sandal _ sandal_0.7714392.jpg
+n02281787/0.000251_junco _ junco_0.98184973.jpg
+n02281787/0.000502_chameleon _ chameleon_0.62721676.jpg
+n02281787/0.000961_stingray _ stingray_0.7384735.jpg
+n02281787/0.000968_jay _ jay_0.9882173.jpg
+n02281787/0.000980_beaker _ wine bottle_0.6430042.jpg
+n02281787/0.001672_wheelbarrow _ wheelbarrow_0.62590575.jpg
+n02281787/0.002957_broom _ broom_0.9580443.jpg
+n02281787/0.004412_porcupine _ flatworm_0.43744177.jpg
+n02317335/0.005192_stick insect _ box turtle_0.67150986.jpg
+n02317335/0.009761_mask _ stingray_0.49609768.jpg
+n02317335/0.013889_washing machine _ washing machine_0.9995658.jpg
+n02317335/0.031607_obelisk _ obelisk_0.9442431.jpg
+n02317335/0.068202_stingray _ stingray_0.6190348.jpg
+n02317335/0.084303_hermit crab _ hermit crab_0.97557276.jpg
+n02325366/0.000224_syringe _ syringe_0.9858657.jpg
+n02325366/0.001004_white-headed capuchin _ white-headed capuchin_0.99309736.jpg
+n02325366/0.001904_limousine _ limousine_0.93073165.jpg
+n02325366/0.002344_shovel _ volcano_0.66525954.jpg
+n02325366/0.002435_bow _ bow_0.67763996.jpg
+n02325366/0.002736_marmot _ marmot_0.9299375.jpg
+n02325366/0.003199_sundial _ sundial_0.76004326.jpg
+n02325366/0.007439_acorn _ acorn_0.5699848.jpg
+n02325366/0.007774_parking meter _ parking meter_0.69773406.jpg
+n02325366/0.010350_nail _ nail_0.46544436.jpg
+n02325366/0.014296_porcupine _ porcupine_0.9958131.jpg
+n02325366/0.043005_American black bear _ American black bear_0.9113142.jpg
+n02346627/0.001491_baboon _ baboon_0.8348084.jpg
+n02346627/0.002261_flagpole _ flagpole_0.9736772.jpg
+n02346627/0.004165_marmot _ marmot_0.96011406.jpg
+n02346627/0.015040_American black bear _ American black bear_0.98322856.jpg
+n02346627/0.021000_skunk _ skunk_0.61225146.jpg
+n02346627/0.024485_cottontail rabbit _ baboon_0.90253687.jpg
+n02346627/0.028716_red fox _ armadillo_0.6293205.jpg
+n02346627/0.031640_marmot _ marmot_0.55821025.jpg
+n02346627/0.037764_American black bear _ American black bear_0.87571025.jpg
+n02346627/0.038350_bald eagle _ bald eagle_0.86925894.jpg
+n02346627/0.058836_baboon _ baboon_0.699691.jpg
+n02356798/0.000003_golf cart _ golf cart_0.9840762.jpg
+n02356798/0.000026_nail _ nail_0.9885433.jpg
+n02356798/0.000036_skunk _ skunk_0.9479611.jpg
+n02356798/0.000126_armadillo _ armadillo_0.99880016.jpg
+n02356798/0.000223_stick insect _ box turtle_0.56165653.jpg
+n02356798/0.000339_mongoose _ jeep_0.9812882.jpg
+n02356798/0.000359_mongoose _ Chihuahua_0.6192796.jpg
+n02356798/0.000397_toaster _ fountain_0.6094231.jpg
+n02356798/0.000612_doormat _ doormat_0.6368758.jpg
+n02356798/0.000825_forklift _ forklift_0.55201757.jpg
+n02356798/0.000908_white-headed capuchin _ white-headed capuchin_0.9957898.jpg
+n02356798/0.001267_skunk _ skunk_0.9383325.jpg
+n02356798/0.001280_African bush elephant _ African bush elephant_0.46836296.jpg
+n02356798/0.001532_mongoose _ mongoose_0.985068.jpg
+n02356798/0.001628_American black bear _ American black bear_0.5979913.jpg
+n02356798/0.002160_cliff _ cliff_0.71444577.jpg
+n02356798/0.002200_white-headed capuchin _ white-headed capuchin_0.9756433.jpg
+n02356798/0.002474_sundial _ sundial_0.7565586.jpg
+n02356798/0.002713_baboon _ baboon_0.89081615.jpg
+n02356798/0.003934_green iguana _ sea lion_0.7055111.jpg
+n02361337/0.000336_garbage truck _ garbage truck_0.6035584.jpg
+n02361337/0.000485_baseball player _ baseball player_0.9120154.jpg
+n02361337/0.000861_rocking chair _ rocking chair_0.56498605.jpg
+n02361337/0.002188_American black bear _ American black bear_0.9929381.jpg
+n02361337/0.004691_mongoose _ mongoose_0.71311194.jpg
+n02410509/0.000008_stethoscope _ stethoscope_0.95369804.jpg
+n02410509/0.042115_shipwreck _ shipwreck_0.6863987.jpg
+n02410509/0.094490_snowmobile _ snowmobile_0.46591586.jpg
+n02445715/0.000418_beaker _ beaker_0.9848097.jpg
+n02445715/0.000518_jeep _ jeep_0.8263997.jpg
+n02445715/0.001582_barn _ barn_0.50661904.jpg
+n02445715/0.002880_red fox _ red fox_0.86327624.jpg
+n02445715/0.003507_American black bear _ American black bear_0.9982462.jpg
+n02445715/0.005002_grand piano _ water tower_0.71959037.jpg
+n02445715/0.010744_cottontail rabbit _ cottontail rabbit_0.41180134.jpg
+n02445715/0.012388_spider web _ spider web_0.9854175.jpg
+n02445715/0.015729_bison _ shovel_0.16473575.jpg
+n02445715/0.026320_armadillo _ tarantula_0.4744224.jpg
+n02445715/0.027765_armadillo _ armadillo_0.863746.jpg
+n02445715/0.052846_tarantula _ tarantula_0.6183147.jpg
+n02445715/0.060961_barn _ barn_0.47040072.jpg
+n02454379/0.005019_breastplate _ chain_0.33755267.jpg
+n02454379/0.007255_marimba _ marimba_0.19336875.jpg
+n02454379/0.010777_porcupine _ porcupine_0.33870572.jpg
+n02454379/0.045127_baboon _ baboon_0.5637396.jpg
+n02454379/0.060808_cottontail rabbit _ cottontail rabbit_0.9842486.jpg
+n02486410/0.026104_white-headed capuchin _ white-headed capuchin_0.6858131.jpg
+n02492035/0.000977_baboon _ baboon_0.9952306.jpg
+n02492035/0.096614_lynx _ baboon_0.50780994.jpg
+n02504458/0.000383_piggy bank _ jellyfish_0.3452409.jpg
+n02504458/0.003399_Chihuahua _ armadillo_0.65346247.jpg
+n02504458/0.007813_umbrella _ umbrella_0.44357142.jpg
+n02504458/0.016982_pug _ Chihuahua_0.7852319.jpg
+n02504458/0.023935_lion _ lion_0.6438906.jpg
+n02504458/0.052835_bison _ bison_0.99760723.jpg
+n02655020/0.001939_crayfish _ crayfish_0.7939939.jpg
+n02655020/0.009913_chameleon _ chameleon_0.6957609.jpg
+n02655020/0.013163_stingray _ stingray_0.98074317.jpg
+n02655020/0.019752_stingray _ stingray_0.6154727.jpg
+n02655020/0.020768_washing machine _ washing machine_0.9763851.jpg
+n02655020/0.034541_reel _ reel_0.92526156.jpg
+n02655020/0.047116_newt _ newt_0.45255157.jpg
+n02655020/0.052990_American bullfrog _ American bullfrog_0.3886549.jpg
+n02655020/0.065327_stingray _ stingray_0.90078354.jpg
+n02669723/0.000023_unicycle _ unicycle_0.34255618.jpg
+n02669723/0.002616_sleeping bag _ sleeping bag_0.89059.jpg
+n02672831/0.000178_racket _ baseball player_0.79479235.jpg
+n02676566/0.000038_fountain _ fountain_0.99783045.jpg
+n02676566/0.000225_drumstick _ drumstick_0.8786231.jpg
+n02676566/0.003410_saxophone _ saxophone_0.92039824.jpg
+n02676566/0.004335_banjo _ banjo_0.98050183.jpg
+n02690373/0.000002_bubble _ bubble_0.9674366.jpg
+n02690373/0.000051_mosque _ mosque_0.99176884.jpg
+n02690373/0.000064_shovel _ umbrella_0.31920817.jpg
+n02690373/0.000110_soap dispenser _ umbrella_0.10627641.jpg
+n02690373/0.003995_barn _ barn_0.32829225.jpg
+n02701002/0.003705_garbage truck _ garbage truck_0.9804689.jpg
+n02730930/0.000059_rhinoceros beetle _ rhinoceros beetle_0.7158926.jpg
+n02730930/0.000489_American alligator _ American alligator_0.94091046.jpg
+n02730930/0.000863_academic gown _ academic gown_0.61824393.jpg
+n02730930/0.005858_drumstick _ drumstick_0.8068722.jpeg
+n02777292/0.001371_baseball player _ suspension bridge_0.6781362.jpg
+n02777292/0.004246_lighthouse _ lighthouse_0.34502232.jpg
+n02777292/0.009473_envelope _ envelope_0.93122655.jpg
+n02777292/0.009483_parking meter _ parking meter_0.70266616.jpg
+n02777292/0.012690_wheelbarrow _ wheelbarrow_0.4076565.jpg
+n02777292/0.017005_cliff _ cliff_0.67549473.jpg
+n02782093/0.000044_doormat _ doormat_0.5393122.jpg
+n02782093/0.000113_goblet _ scorpion_0.49414665.jpg
+n02782093/0.000187_dumbbell _ dumbbell_0.36404118.jpg
+n02782093/0.000193_fountain _ fountain_0.81340253.jpg
+n02782093/0.000218_torch _ torch_0.8678301.jpg
+n02782093/0.000455_syringe _ syringe_0.8350158.jpg
+n02787622/0.000744_couch _ couch_0.51193833.jpg
+n02787622/0.004599_marimba _ accordion_0.25991488.jpg
+n02793495/0.000473_Christmas stocking _ Christmas stocking_0.972715.jpg
+n02793495/0.000781_doormat _ doormat_0.8351864.jpg
+n02793495/0.001916_spider web _ spider web_0.62213826.jpg
+n02793495/0.005426_saxophone _ accordion_0.32161304.jpg
+n02793495/0.007673_rocking chair _ rocking chair_0.9599001.jpg
+n02797295/0.000297_vulture _ vulture_0.5033175.jpg
+n02797295/0.000530_dumbbell _ dumbbell_0.31885403.jpg
+n02797295/0.000810_shipwreck _ cliff_0.2770289.jpg
+n02797295/0.000871_chain _ chain_0.88984954.jpg
+n02797295/0.001089_canoe _ canoe_0.68855625.jpg
+n02797295/0.001544_feather boa _ feather boa_0.2683044.jpg
+n02797295/0.005364_forklift _ forklift_0.86150414.jpg
+n02797295/0.005698_chain _ chain_0.859678.jpg
+n02802426/0.000481_baseball player _ baseball player_0.6199775.jpg
+n02802426/0.000768_unicycle _ unicycle_0.8141451.jpg
+n02802426/0.001889_unicycle _ tricycle_0.7427867.jpg
+n02802426/0.001996_baseball player _ baseball player_0.77335674.jpg
+n02802426/0.002842_unicycle _ unicycle_0.91042995.jpg
+n02802426/0.003813_breastplate _ dumbbell_0.6549416.jpg
+n02802426/0.004516_unicycle _ unicycle_0.8435936.jpg
+n02802426/0.005605_flagpole _ flagpole_0.62225515.jpg
+n02802426/0.006705_unicycle _ unicycle_0.96805644.jpg
+n02814860/0.000246_green iguana _ green iguana_0.37595657.jpg
+n02814860/0.000349_fountain _ fountain_0.76448435.jpg
+n02814860/0.000560_baseball player _ baseball player_0.981062.jpg
+n02814860/0.000766_shipwreck _ shipwreck_0.94992596.jpg
+n02814860/0.001861_submarine _ submarine_0.9862991.jpg
+n02815834/0.004065_sewing machine _ sewing machine_0.73672706.jpg
+n02837789/0.001255_cello _ drumstick_0.2843964.jpg
+n02837789/0.001513_mask _ teddy bear_0.668356.jpg
+n02837789/0.002531_weevil _ weevil_0.18710358.jpg
+n02837789/0.003724_apron _ apron_0.6133991.jpg
+n02879718/0.001109_volleyball _ canoe_0.6660961.jpg
+n02879718/0.001596_suspension bridge _ suspension bridge_0.36145955.jpg
+n02879718/0.001843_marimba _ marimba_0.98919654.jpg
+n02879718/0.004978_shovel _ shovel_0.8565913.jpg
+n02879718/0.007570_baseball player _ baseball player_0.97235256.jpg
+n02883205/0.000002_broom _ broom_0.999652.jpg
+n02883205/0.000037_saxophone _ saxophone_0.97157425.jpg
+n02883205/0.000671_saxophone _ saxophone_0.9929671.jpg
+n02883205/0.001481_accordion _ accordion_0.9131745.jpg
+n02883205/0.004048_saxophone _ bow_0.4818122.jpg
+n02895154/0.000920_bikini _ stethoscope_0.47870985.jpg
+n02895154/0.001217_parachute _ parachute_0.8430713.jpg
+n02906734/0.000009_parachute _ parachute_0.58212215.jpg
+n02906734/0.000826_corn _ corn_0.9971601.jpg
+n02906734/0.001192_shovel _ shovel_0.9757332.jpg
+n02906734/0.001323_chain _ chain_0.6846753.jpg
+n02906734/0.003060_revolver _ umbrella_0.41091812.jpg
+n02906734/0.003155_dumbbell _ mosque_0.23488869.jpg
+n02906734/0.007152_balance beam _ balance beam_0.6085153.jpg
+n02948072/0.000104_breastplate _ breastplate_0.7970899.jpg
+n02948072/0.000305_soap dispenser _ soap dispenser_0.9948515.jpg
+n02948072/0.000335_marimba _ marimba_0.99702805.jpg
+n02948072/0.000370_nail _ nail_0.9747762.jpg
+n02948072/0.000499_wine bottle _ wine bottle_0.96662515.jpg
+n02948072/0.000506_bikini _ bikini_0.87504405.jpg
+n02948072/0.000543_fountain _ fountain_0.59983426.jpg
+n02948072/0.001275_organ _ organ_0.8944553.jpg
+n02948072/0.002187_jellyfish _ jellyfish_0.8875567.jpg
+n02948072/0.002252_billiard table _ billiard table_0.78806734.jpg
+n02948072/0.002417_stethoscope _ stethoscope_0.27997452.jpg
+n02948072/0.004995_toaster _ toaster_0.22371158.jpg
+n02951358/0.001659_snowmobile _ snowmobile_0.97036767.jpg
+n02951358/0.004733_snowmobile _ snowmobile_0.8338977.jpg
+n02980441/0.000010_dumbbell _ volleyball_0.4616829.jpg
+n02980441/0.000157_bikini _ bubble_0.50830793.jpg
+n02980441/0.000539_obelisk _ obelisk_0.9962004.jpg
+n02992211/0.005300_torch _ torch_0.42796063.jpg
+n02999410/0.000022_basketball _ volleyball_0.5053592.jpg
+n02999410/0.000117_go-kart _ go-kart_0.43510538.jpg
+n02999410/0.000263_washing machine _ washing machine_0.88021415.jpg
+n02999410/0.000423_parking meter _ parking meter_0.6653561.jpg
+n02999410/0.000497_rocking chair _ rocking chair_0.9777526.jpg
+n02999410/0.000686_accordion _ accordion_0.4840809.jpg
+n02999410/0.001130_hair dryer _ hair dryer_0.73442703.jpg
+n02999410/0.001985_suspension bridge _ suspension bridge_0.50811076.jpg
+n02999410/0.003192_tricycle _ tricycle_0.95350903.jpg
+n02999410/0.003647_sandal _ sandal_0.9450316.jpg
+n02999410/0.004217_barn _ barn_0.69252956.jpg
+n02999410/0.007956_tricycle _ tricycle_0.901848.jpg
+n03014705/0.000444_umbrella _ umbrella_0.4948334.jpg
+n03014705/0.002111_go-kart _ go-kart_0.4254648.jpg
+n03014705/0.004892_parking meter _ parking meter_0.6575931.jpg
+n03026506/0.000016_bikini _ bikini_0.9713642.jpg
+n03026506/0.005792_sandal _ sandal_0.8444126.jpg
+n03026506/0.006644_envelope _ envelope_0.96437263.jpg
+n03026506/0.007950_Persian cat _ Persian cat_0.79037213.jpg
+n03026506/0.008645_feather boa _ feather boa_0.696209.jpg
+n03124043/0.000015_spatula _ spatula_0.6068145.jpg
+n03124043/0.000016_torch _ torch_0.9957065.jpg
+n03124043/0.000253_unicycle _ unicycle_0.7838304.jpg
+n03124043/0.001024_sandal _ sandal_0.9968527.jpg
+n03124043/0.001154_bow tie _ bow tie_0.9622156.jpg
+n03124043/0.005009_chain _ chain_0.54816806.jpg
+n03125729/0.000150_teddy bear _ teddy bear_0.97548306.jpg
+n03187595/0.001229_washing machine _ washing machine_0.8382476.jpg
+n03187595/0.004396_couch _ couch_0.69470966.jpg
+n03187595/0.006834_sewing machine _ sewing machine_0.9814813.jpg
+n03196217/0.030176_parking meter _ parking meter_0.9876731.jpg
+n03223299/0.000171_shipwreck _ shipwreck_0.8980139.jpg
+n03223299/0.000874_umbrella _ umbrella_0.76698834.jpg
+n03223299/0.001362_manhole cover _ manhole cover_0.9977582.jpg
+n03250847/0.004698_cowboy boot _ cowboy boot_0.762728.jpg
+n03250847/0.005864_racket _ racket_0.37979558.jpg
+n03250847/0.006516_cowboy boot _ cowboy boot_0.5993182.jpg
+n03255030/0.000541_baseball player _ baseball player_0.9301466.jpg
+n03255030/0.005852_digital clock _ digital clock_0.9894539.jpg
+n03255030/0.005953_syringe _ bubble_0.8161532.jpg
+n03255030/0.007848_hockey puck _ hockey puck_0.96236515.jpg
+n03291819/0.000025_toaster _ garbage truck_0.3398307.jpg
+n03291819/0.000102_stethoscope _ stethoscope_0.6316957.jpg
+n03291819/0.000570_chain _ chain_0.9050705.jpg
+n03291819/0.000759_cowboy boot _ quill_0.36305293.jpg
+n03291819/0.001032_drumstick _ drumstick_0.5341594.jpg
+n03291819/0.005710_drumstick _ drumstick_0.47654855.jpg
+n03291819/0.006374_chain _ chain_0.9820403.jpg
+n03325584/0.000046_cliff _ cliff_0.75647396.jpg
+n03325584/0.001789_kimono _ kimono_0.97420144.jpg
+n03355925/0.000170_tank _ tank_0.9780529.jpg
+n03355925/0.000174_golf cart _ golf cart_0.9407343.jpg
+n03355925/0.000253_shovel _ shovel_0.8020292.jpg
+n03355925/0.001236_bow _ bow_0.9285621.jpg
+n03355925/0.001815_tank _ tank_0.82015055.jpg
+n03384352/0.004027_sundial _ sundial_0.4056988.jpg
+n03384352/0.004106_shovel _ garbage truck_0.23295106.jpg
+n03384352/0.006989_steam locomotive _ steam locomotive_0.9878341.jpg
+n03388043/0.000138_nail _ nail_0.8766797.jpg
+n03388043/0.000187_shovel _ shovel_0.4722107.jpg
+n03388043/0.002036_great egret _ great egret_0.6433843.jpg
+n03388043/0.004794_goose _ cradle_0.38821462.jpg
+n03388043/0.008721_obelisk _ obelisk_0.67736197.jpg
+n03417042/0.000174_obelisk _ obelisk_0.9524261.jpg
+n03417042/0.003110_steam locomotive _ steam locomotive_0.9871891.jpg
+n03443371/0.000092_torch _ torch_0.9990038.jpg
+n03443371/0.000113_mask _ mask_0.998588.jpg
+n03443371/0.000179_doormat _ doormat_0.32913226.jpg
+n03443371/0.001072_maraca _ torch_0.89337605.jpg
+n03443371/0.001769_bubble _ bubble_0.91161686.jpg
+n03443371/0.006697_sandal _ sandal_0.815812.jpg
+n03444034/0.001466_golf cart _ golf cart_0.9870653.jpg
+n03444034/0.001946_lighter _ lighter_0.62163395.jpg
+n03445924/0.003505_baseball player _ baseball player_0.6723684.jpg
+n03445924/0.003645_school bus _ school bus_0.9134895.jpg
+n03445924/0.005414_shipwreck _ shipwreck_0.41698587.jpg
+n03445924/0.009679_limousine _ limousine_0.66518366.jpg
+n03452741/0.002550_wheelbarrow _ wheelbarrow_0.94357973.jpg
+n03452741/0.002624_tank _ tank_0.62712306.jpg
+n03452741/0.002771_chain _ chain_0.9575044.jpg
+n03483316/0.000665_corn _ quill_0.33293766.jpg
+n03483316/0.001812_sewing machine _ sewing machine_0.5712916.jpg
+n03584829/0.104805_golf cart _ golf cart_0.73568964.jpg
+n03590841/0.000438_tricycle _ tricycle_0.9429144.jpg
+n03590841/0.000579_balloon _ balloon_0.81238264.jpg
+n03590841/0.000828_marimba _ marimba_0.30807456.jpg
+n03590841/0.001097_ocarina _ ocarina_0.94151133.jpg
+n03590841/0.001115_rocking chair _ rocking chair_0.2192492.jpg
+n03594945/0.000579_suspension bridge _ suspension bridge_0.9724807.jpg
+n03594945/0.000626_toaster _ toaster_0.6505447.jpg
+n03594945/0.001371_snowmobile _ snowmobile_0.65018964.jpg
+n03594945/0.003366_snowplow _ snowplow_0.9504838.jpg
+n03594945/0.003506_garbage truck _ garbage truck_0.53067577.jpg
+n03594945/0.003887_limousine _ limousine_0.98892874.jpg
+n03594945/0.005314_forklift _ forklift_0.92775595.jpg
+n03617480/0.000033_torch _ torch_0.95143926.jpg
+n03617480/0.000109_tricycle _ tricycle_0.9414759.jpg
+n03617480/0.001999_balance beam _ balance beam_0.6018617.jpg
+n03617480/0.002719_cradle _ cradle_0.4080295.jpg
+n03617480/0.003238_basketball _ basketball_0.67568874.jpg
+n03666591/0.000035_rotary dial telephone _ rotary dial telephone_0.82112634.jpg
+n03666591/0.000041_pretzel _ pretzel_0.73686063.jpg
+n03666591/0.000104_limousine _ garbage truck_0.7630496.jpg
+n03666591/0.000316_torch _ torch_0.99997807.jpg
+n03666591/0.000365_banjo _ stethoscope_0.3202658.jpg
+n03666591/0.000400_couch _ couch_0.6695055.jpg
+n03666591/0.000616_mitten _ mitten_0.85083616.jpg
+n03666591/0.000949_hair dryer _ hair dryer_0.98320985.jpg
+n03666591/0.002436_hot dog _ hot dog_0.51786053.jpg
+n03666591/0.002702_pufferfish _ pufferfish_0.2625372.jpg
+n03666591/0.002911_cowboy boot _ cowboy boot_0.8555242.jpg
+n03666591/0.003857_wine bottle _ wine bottle_0.90629035.jpg
+n03666591/0.004358_fountain _ fountain_0.6623201.jpg
+n03670208/0.006405_flagpole _ flagpole_0.23970705.jpg
+n03717622/0.000046_goose _ goose_0.47306445.jpg
+n03717622/0.000116_garbage truck _ garbage truck_0.81650823.jpg
+n03717622/0.000145_ambulance _ ambulance_0.66229546.jpg
+n03717622/0.000471_tricycle _ tricycle_0.9039768.jpg
+n03717622/0.005925_chain _ doormat_0.2705095.jpg
+n03717622/0.008056_maraca _ tricycle_0.10410704.jpg
+n03720891/0.001783_sleeping bag _ sleeping bag_0.79801434.jpg
+n03720891/0.002174_salt shaker _ salt shaker_0.89608926.jpg
+n03720891/0.003992_stethoscope _ tricycle_0.606643.jpg
+n03721384/0.000317_saxophone _ saxophone_0.9976955.jpg
+n03721384/0.002419_syringe _ syringe_0.31444052.jpg
+n03721384/0.002858_umbrella _ umbrella_0.56002307.jpg
+n03721384/0.004525_balance beam _ balance beam_0.5820675.jpg
+n03724870/0.000008_forklift _ forklift_0.9451102.jpg
+n03724870/0.000107_syringe _ syringe_0.9978022.jpg
+n03724870/0.000238_bow _ bow_0.97745115.jpg
+n03724870/0.000473_drumstick _ syringe_0.2202519.jpg
+n03724870/0.000808_academic gown _ academic gown_0.91025233.jpg
+n03724870/0.002060_maraca _ maraca_0.99521893.jpg
+n03724870/0.002107_academic gown _ academic gown_0.987983.jpg
+n03724870/0.004546_breastplate _ breastplate_0.8427754.jpg
+n03724870/0.005058_academic gown _ academic gown_0.9646488.jpg
+n03775071/0.000267_sleeping bag _ sleeping bag_0.99363095.jpg
+n03775071/0.000698_shovel _ shovel_0.9705545.jpg
+n03775071/0.000761_hair dryer _ hair dryer_0.7029159.jpg
+n03775071/0.002833_dumbbell _ dumbbell_0.6754055.jpg
+n03775071/0.004859_shovel _ shovel_0.80679655.jpg
+n03775071/0.007840_cliff _ stingray_0.4529842.jpg
+n03788195/0.000962_suspension bridge _ suspension bridge_0.94575495.jpg
+n03788195/0.001621_water tower _ water tower_0.99371207.jpg
+n03788195/0.005660_garbage truck _ garbage truck_0.66341865.jpg
+n03804744/0.004279_parking meter _ parking meter_0.83385473.jpg
+n03804744/0.006977_chest _ chest_0.81236815.jpg
+n03837869/0.001170_organ _ organ_0.48256105.jpg
+n03837869/0.002014_suspension bridge _ suspension bridge_0.81768304.jpg
+n03837869/0.002023_lighthouse _ lighthouse_0.5898798.jpg
+n03837869/0.008761_lighthouse _ lighthouse_0.9135905.jpg
+n03840681/0.000107_sea lion _ sea lion_0.7614331.jpg
+n03840681/0.000743_revolver _ revolver_0.99431473.jpg
+n03854065/0.000001_hockey puck _ hockey puck_0.99970394.jpg
+n03854065/0.000019_kimono _ kimono_0.9984642.jpg
+n03888257/0.000150_mosque _ mosque_0.99758077.jpg
+n03888257/0.001076_sleeping bag _ sleeping bag_0.9976997.jpg
+n03888257/0.001582_umbrella _ umbrella_0.20869246.jpg
+n03891332/0.002203_flagpole _ flagpole_0.9250287.jpg
+n03891332/0.002763_rocking chair _ suspension bridge_0.20285022.jpg
+n03891332/0.003727_syringe _ syringe_0.93799996.jpg
+n03935335/0.003328_tricycle _ tricycle_0.5629901.jpg
+n03935335/0.004446_beaker _ beaker_0.4711127.jpg
+n03935335/0.005106_racket _ racket_0.46333244.jpg
+n03982430/0.001078_drumstick _ drumstick_0.9615233.jpg
+n03982430/0.002916_lynx _ lynx_0.61975855.jpg
+n03982430/0.002953_sandal _ sandal_0.57480615.jpg
+n03982430/0.005102_couch _ couch_0.9976859.jpg
+n03982430/0.008026_revolver _ revolver_0.4695935.jpg
+n04019541/0.001779_stethoscope _ stethoscope_0.70013833.jpg
+n04019541/0.002459_spider web _ spider web_0.42300206.jpg
+n04019541/0.003902_racket _ racket_0.39869162.jpg
+n04033901/0.007282_cradle _ banjo_0.37631825.jpg
+n04033901/0.013952_wheelbarrow _ wheelbarrow_0.70051235.jpg
+n04039381/0.001050_German Shepherd Dog _ shovel_0.89413935.jpg
+n04039381/0.002002_bubble _ reel_0.56941915.jpg
+n04039381/0.002914_balance beam _ balance beam_0.97225034.jpg
+n04039381/0.003100_spatula _ spatula_0.54712015.jpg
+n04039381/0.007830_broom _ broom_0.953537.jpg
+n04067472/0.003371_unicycle _ unicycle_0.5482492.jpg
+n04067472/0.003612_stingray _ stingray_0.69782186.jpg
+n04067472/0.012248_broom _ broom_0.9136391.jpg
+n04086273/0.000017_baseball player _ baseball player_0.92042077.jpg
+n04086273/0.000219_marimba _ marimba_0.7152233.jpg
+n04099969/0.000101_banjo _ banjo_0.64899594.jpg
+n04099969/0.000319_stick insect _ stick insect_0.99756765.jpg
+n04099969/0.003287_wheelbarrow _ wheelbarrow_0.4307029.jpeg
+n04099969/0.004456_wheelbarrow _ canoe_0.50368714.jpg
+n04099969/0.005452_sewing machine _ sewing machine_0.83029205.jpg
+n04118538/0.000097_marimba _ marimba_0.54402554.jpg
+n04118538/0.002923_baseball player _ baseball player_0.97043836.jpg
+n04118538/0.006420_balance beam _ balance beam_0.92347026.jpg
+n04131690/0.000126_spatula _ spatula_0.9951043.jpg
+n04131690/0.000133_beaker _ beaker_0.6626085.jpg
+n04131690/0.000447_umbrella _ umbrella_0.51605564.jpg
+n04131690/0.000457_sundial _ sundial_0.6012464.jpg
+n04131690/0.001727_goblet _ goblet_0.543996.jpg
+n04131690/0.002980_rotary dial telephone _ rotary dial telephone_0.8230123.jpg
+n04133789/0.000153_couch _ couch_0.9577572.jpg
+n04133789/0.000212_apron _ apron_0.38139293.jpg
+n04133789/0.001047_unicycle _ parachute_0.44787523.jpg
+n04133789/0.001356_cowboy boot _ cowboy boot_0.99909973.jpg
+n04133789/0.001524_apron _ apron_0.58518994.jpg
+n04133789/0.001679_bikini _ bikini_0.9944891.jpg
+n04133789/0.003389_broom _ umbrella_0.70268995.jpg
+n04133789/0.004874_bow _ garbage truck_0.1494392.jpg
+n04133789/0.008454_bow tie _ bow tie_0.7654846.jpg
+n04141076/0.000044_breastplate _ breastplate_0.97281885.jpg
+n04141076/0.001990_shovel _ shovel_0.6684435.jpg
+n04141076/0.002591_broom _ broom_0.74988085.jpg
+n04146614/0.000081_apron _ apron_0.580431.jpg
+n04146614/0.000352_unicycle _ unicycle_0.8215056.jpg
+n04146614/0.001724_revolver _ revolver_0.554522.jpg
+n04146614/0.005570_garbage truck _ garbage truck_0.6234888.jpg
+n04146614/0.005737_digital clock _ digital clock_0.55944896.jpg
+n04146614/0.008628_limousine _ limousine_0.9559494.jpg
+n04147183/0.000138_reel _ reel_0.99536043.jpg
+n04147183/0.000725_rocking chair _ rocking chair_0.34845778.jpg
+n04147183/0.003104_barn _ barn_0.94614226.jpg
+n04179913/0.000100_banana _ wheelbarrow_0.19620313.jpg
+n04179913/0.000924_revolver _ revolver_0.8910011.jpg
+n04179913/0.001394_marimba _ marimba_0.7989689.jpg
+n04179913/0.006024_guacamole _ custard apple_0.5550306.jpg
+n04208210/0.000055_ocarina _ ocarina_0.9253888.jpg
+n04208210/0.001978_fountain _ fountain_0.68814445.jpg
+n04208210/0.005995_American bullfrog _ American bullfrog_0.83684456.jpg
+n04235860/0.001098_rocking chair _ rocking chair_0.54623854.jpg
+n04235860/0.002486_dumbbell _ parachute_0.28937677.jpg
+n04252077/0.000340_obelisk _ obelisk_0.6567809.jpg
+n04252077/0.000847_snowplow _ snowplow_0.998111.jpg
+n04252077/0.002722_vulture _ vulture_0.2075817.jpg
+n04252225/0.001067_tank _ tank_0.9207793.jpg
+n04252225/0.002810_steam locomotive _ steam locomotive_0.98814756.jpg
+n04254120/0.000198_envelope _ envelope_0.79948467.jpg
+n04270147/0.000130_apron _ apron_0.9941689.jpg
+n04270147/0.000290_stethoscope _ stethoscope_0.6888886.jpg
+n04270147/0.000916_sleeping bag _ sleeping bag_0.77573377.jpg
+n04270147/0.006468_syringe _ syringe_0.9175649.jpg
+n04275548/0.000051_shovel _ shovel_0.9018235.jpg
+n04275548/0.000521_goblet _ beaker_0.55400807.jpg
+n04275548/0.000623_bee _ bee_0.5054691.jpg
+n04275548/0.001640_breastplate _ breastplate_0.2523939.jpg
+n04275548/0.001704_fountain _ fountain_0.9957296.jpg
+n04275548/0.002958_envelope _ envelope_0.2585564.jpg
+n04275548/0.003545_flagpole _ flagpole_0.5262243.jpg
+n04275548/0.008469_nail _ nail_0.899208.jpg
+n04310018/0.000276_viaduct _ viaduct_0.99622846.jpg
+n04310018/0.000293_viaduct _ viaduct_0.9978751.jpg
+n04310018/0.000527_flagpole _ flagpole_0.7390506.jpg
+n04310018/0.000591_cliff _ schooner_0.22560774.jpg
+n04310018/0.000992_snowplow _ snowplow_0.9974656.jpg
+n04310018/0.002514_volcano _ volcano_0.84144276.jpg
+n04310018/0.003850_torch _ torch_0.87651145.jpg
+n04317175/0.000730_tricycle _ tricycle_0.62471396.jpg
+n04317175/0.003477_Golden Retriever _ Golden Retriever_0.8510144.jpg
+n04317175/0.005421_umbrella _ umbrella_0.8317893.jpg
+n04344873/0.000005_sleeping bag _ sleeping bag_0.99997973.jpg
+n04344873/0.000972_cowboy boot _ obelisk_0.20797244.jpg
+n04344873/0.002029_Christmas stocking _ tricycle_0.46461135.jpg
+n04344873/0.002067_banjo _ banjo_0.5066929.jpg
+n04344873/0.003612_Chihuahua _ Chihuahua_0.13364573.jpg
+n04344873/0.004502_breastplate _ sleeping bag_0.5752009.jpg
+n04344873/0.004556_hair dryer _ hair dryer_0.25823945.jpg
+n04344873/0.005364_tricycle _ tricycle_0.32430193.jpg
+n04344873/0.006069_rocking chair _ rocking chair_0.5290051.jpg
+n04347754/0.000084_parking meter _ parking meter_0.8842599.jpg
+n04347754/0.000218_revolver _ jellyfish_0.15738964.jpg
+n04347754/0.000993_snowmobile _ snowmobile_0.80085367.jpg
+n04347754/0.001405_viaduct _ viaduct_0.8445672.jpg
+n04355338/0.000106_castle _ barn_0.75712645.jpg
+n04355338/0.000952_doormat _ doormat_0.987392.jpg
+n04355338/0.004933_mosque _ mosque_0.41922918.jpg
+n04355338/0.007806_envelope _ envelope_0.95022005.jpg
+n04366367/0.000203_rapeseed _ rapeseed_0.9169785.jpg
+n04366367/0.000274_unicycle _ unicycle_0.9957695.jpg
+n04366367/0.000310_jay _ jay_0.97126716.jpg
+n04366367/0.001825_sundial _ sundial_0.5482512.jpg
+n04366367/0.002444_volcano _ volcano_0.92268467.jpg
+n04376876/0.001902_stethoscope _ stethoscope_0.7587086.jpg
+n04376876/0.002271_drumstick _ drumstick_0.8992489.jpg
+n04389033/0.000353_parachute _ parachute_0.9584183.jpg
+n04389033/0.001275_revolver _ envelope_0.6812225.jpg
+n04389033/0.001928_barn _ barn_0.4816568.jpg
+n04389033/0.002357_torch _ torch_0.7906594.jpg
+n04389033/0.006616_chest _ chest_0.2886546.jpg
+n04399382/0.000037_forklift _ forklift_0.9504747.jpg
+n04399382/0.000193_wheelbarrow _ wheelbarrow_0.34275186.jpg
+n04399382/0.000253_wheelbarrow _ wheelbarrow_0.918179.jpg
+n04399382/0.000329_syringe _ syringe_0.46685815.jpg
+n04399382/0.000494_limousine _ limousine_0.7786911.jpg
+n04399382/0.000595_hockey puck _ hockey puck_0.63523066.jpg
+n04399382/0.001606_maraca _ maraca_0.8513579.jpg
+n04399382/0.001748_cheeseburger _ cheeseburger_0.5278603.jpg
+n04399382/0.003428_feather boa _ feather boa_0.9284654.jpg
+n04399382/0.003666_forklift _ forklift_0.6390041.jpg
+n04399382/0.008433_torch _ torch_0.1376886.jpg
+n04399382/0.008448_cradle _ pug_0.09733206.jpg
+n04442312/0.001837_washing machine _ washing machine_0.9675069.jpg
+n04442312/0.005481_shovel _ shovel_0.34908095.jpg
+n04442312/0.005976_kimono _ feather boa_0.29145172.jpg
+n04456115/0.000982_suspension bridge _ fountain_0.40101874.jpg
+n04456115/0.001055_obelisk _ obelisk_0.31204504.jpg
+n04456115/0.001068_fountain _ fountain_0.9091636.jpg
+n04456115/0.001771_fountain _ fountain_0.48916262.jpg
+n04456115/0.004664_crayfish _ crayfish_0.20417923.jpg
+n04482393/0.002256_broom _ broom_0.72236055.jpg
+n04507155/0.002760_red fox _ red fox_0.8693995.jpg
+n04507155/0.003028_quill _ quill_0.99410385.jpg
+n04507155/0.003685_barn _ barn_0.28171128.jpg
+n04507155/0.004388_quill _ quill_0.9661143.jpg
+n04507155/0.007578_golf cart _ golf cart_0.78422743.jpg
+n04507155/0.008561_schooner _ schooner_0.60721153.jpg
+n04509417/0.000527_fountain _ canoe_0.5141772.jpg
+n04509417/0.003172_wheelbarrow _ wheelbarrow_0.8827826.jpg
+n04509417/0.004019_sundial _ sundial_0.95887965.jpg
+n04509417/0.004902_cliff _ cliff_0.48230842.jpg
+n04532670/0.000316_tricycle _ tricycle_0.7536634.jpg
+n04532670/0.000440_cliff _ cliff_0.7356634.jpg
+n04532670/0.000496_fountain _ fountain_0.98943883.jpg
+n04532670/0.007409_submarine _ submarine_0.39657268.jpg
+n04540053/0.000516_flagpole _ flagpole_0.45126885.jpg
+n04540053/0.000556_suspension bridge _ suspension bridge_0.99439585.jpg
+n04540053/0.004003_balance beam _ balance beam_0.8891886.jpg
+n04540053/0.006526_balance beam _ balance beam_0.8597319.jpg
+n04540053/0.007274_baseball player _ baseball player_0.9529488.jpg
+n04554684/0.000084_basketball _ basketball_0.92094874.jpg
+n04554684/0.002913_ocarina _ fountain_0.2569341.jpg
+n04554684/0.003532_unicycle _ balance beam_0.35736674.jpg
+n04562935/0.000241_steam locomotive _ steam locomotive_0.9962722.jpg
+n04562935/0.000967_lighthouse _ lighthouse_0.94879043.jpg
+n04562935/0.001032_castle _ lighthouse_0.39703944.jpg
+n04562935/0.001315_schooner _ schooner_0.72983223.jpg
+n04562935/0.001623_steam locomotive _ steam locomotive_0.99788934.jpg
+n04562935/0.002692_parking meter _ parking meter_0.9255531.jpg
+n04562935/0.003894_obelisk _ obelisk_0.72475666.jpg
+n04562935/0.005786_bald eagle _ bald eagle_0.7215513.jpg
+n04591713/0.000065_mitten _ mitten_0.9951711.jpg
+n04591713/0.000194_balance beam _ balance beam_0.55012393.jpg
+n04591713/0.000548_marimba _ marimba_0.93763137.jpg
+n04591713/0.000813_accordion _ accordion_0.31460658.jpg
+n04591713/0.000983_goblet _ chain_0.49022016.jpg
+n04591713/0.001438_apron _ apron_0.32340395.jpg
+n04591713/0.002368_submarine _ submarine_0.54824.jpg
+n04591713/0.003336_goblet _ crayfish_0.3547749.jpg
+n04606251/0.003469_sundial _ sundial_0.9573923.jpg
+n04606251/0.003483_cliff _ cliff_0.9972174.jpg
+n07583066/0.000010_drumstick _ drumstick_0.9068981.jpg
+n07583066/0.000015_acorn _ acorn_0.99248815.jpg
+n07583066/0.000220_bow tie _ bow tie_0.62718904.jpg
+n07583066/0.001225_cucumber _ cucumber_0.9223961.jpg
+n07695742/0.000001_goose _ goose_0.7543604.jpg
+n07695742/0.002810_basketball _ basketball_0.8302801.jpg
+n07697313/0.000725_tricycle _ tricycle_0.5080747.jpg
+n07697313/0.001085_syringe _ syringe_0.7379427.jpg
+n07697313/0.006780_hot dog _ hot dog_0.99364483.jpg
+n07697537/0.001462_syringe _ syringe_0.71310896.jpg
+n07697537/0.001671_cowboy boot _ cowboy boot_0.19178927.jpg
+n07697537/0.005575_ocarina _ ocarina_0.91939414.jpg
+n07714990/0.000556_cucumber _ cucumber_0.8017831.jpg
+n07714990/0.003868_wheelbarrow _ wheelbarrow_0.71372765.jpg
+n07718472/0.000177_spatula _ spatula_0.993026.jpg
+n07718472/0.000181_dumbbell _ dumbbell_0.39254454.jpg
+n07718472/0.000963_bubble _ bubble_0.6485596.jpg
+n07718472/0.001273_syringe _ syringe_0.42960885.jpg
+n07718472/0.003135_hot dog _ hot dog_0.89073014.jpg
+n07718472/0.004418_broccoli _ broccoli_0.86053485.jpg
+n07720875/0.000027_crayfish _ crayfish_0.99075127.jpg
+n07720875/0.000334_guacamole _ guacamole_0.9766052.jpg
+n07720875/0.000336_banana _ banana_0.9862942.jpg
+n07720875/0.000490_umbrella _ umbrella_0.77023846.jpg
+n07720875/0.000626_soap dispenser _ soap dispenser_0.6141765.jpg
+n07720875/0.002082_apron _ apron_0.27632636.jpg
+n07720875/0.003625_carbonara _ carbonara_0.79030174.jpg
+n07720875/0.003733_cheeseburger _ spatula_0.59590966.jpg
+n07734744/0.000002_quill _ quill_0.92482966.jpg
+n07734744/0.000059_acorn _ acorn_0.9999782.jpg
+n07734744/0.000128_maraca _ marimba_0.72062266.jpg
+n07734744/0.000304_snail _ hermit crab_0.81911755.jpg
+n07734744/0.000711_chameleon _ chameleon_0.94823015.jpg
+n07734744/0.000847_chain _ chain_0.88375306.jpg
+n07734744/0.000852_snail _ snail_0.971891.jpg
+n07734744/0.001008_centipede _ stick insect_0.89806366.jpg
+n07734744/0.001145_jay _ hummingbird_0.7768037.jpg
+n07734744/0.001370_spatula _ spatula_0.82160896.jpg
+n07734744/0.001733_acorn _ nail_0.96233755.jpg
+n07734744/0.002138_toaster _ cockroach_0.44372568.jpg
+n07734744/0.002613_syringe _ syringe_0.49629134.jpg
+n07734744/0.003999_flatworm _ flatworm_0.7342563.jpg
+n07734744/0.005131_nail _ nail_0.99974686.jpg
+n07734744/0.006028_nail _ nail_0.668555.jpg
+n07734744/0.008339_koala _ koala_0.6604706.jpg
+n07734744/0.014583_vulture _ shovel_0.40596926.jpg
+n07734744/0.015256_feather boa _ feather boa_0.6188469.jpg
+n07734744/0.022461_doormat _ doormat_0.93532526.jpg
+n07749582/0.000129_carbonara _ crayfish_0.22962761.jpg
+n07749582/0.000210_corn _ corn_0.98148084.jpg
+n07749582/0.001001_toaster _ toaster_0.49189568.jpg
+n07749582/0.002158_broom _ broom_0.4119467.jpg
+n07749582/0.004617_guacamole _ guacamole_0.7117461.jpg
+n07753592/0.000001_digital clock _ digital clock_0.56502366.jpg
+n07753592/0.003238_broom _ broom_0.30217755.jpg
+n07753592/0.003507_tricycle _ tricycle_0.2007816.jpg
+n07753592/0.003546_hot dog _ hot dog_0.61223835.jpg
+n07753592/0.005297_canoe _ sandal_0.56941384.jpg
+n07760859/0.009475_small white _ small white_0.49169064.jpg
+n07768694/0.000005_guacamole _ guacamole_0.9993642.jpg
+n07768694/0.000012_candle _ candle_0.99372995.jpg
+n07768694/0.000064_corn _ corn_0.6636391.jpg
+n07768694/0.000088_beaker _ beaker_0.92879397.jpg
+n07768694/0.000098_spatula _ spatula_0.86050206.jpg
+n07768694/0.000146_candle _ candle_0.3445143.jpg
+n07768694/0.000415_cheeseburger _ cheeseburger_0.5823081.jpg
+n07768694/0.000576_bell pepper _ bell pepper_0.7899508.jpg
+n07768694/0.000895_corn _ corn_0.9241539.jpg
+n07831146/0.000920_ocarina _ ocarina_0.86764795.jpg
+n07831146/0.001696_cheeseburger _ hot dog_0.51696986.jpg
+n07831146/0.005607_spatula _ spatula_0.9367688.jpg
+n09229709/0.000002_wine bottle _ wine bottle_0.9999958.jpg
+n09229709/0.000026_spatula _ spatula_0.9455658.jpg
+n09229709/0.000269_chain _ chain_0.9935521.jpg
+n09229709/0.000490_salt shaker _ salt shaker_0.53018343.jpg
+n09229709/0.000710_pug _ pug_0.89859635.jpg
+n09229709/0.002388_hair dryer _ balance beam_0.31375816.jpg
+n09229709/0.003141_banana _ banana_0.41142792.jpg
+n09229709/0.003733_mushroom _ mushroom_0.81837994.jpg
+n09246464/0.000780_fountain _ fountain_0.9983113.jpg
+n09246464/0.000957_snowplow _ shovel_0.527408.jpg
+n09472597/0.000070_reel _ reel_0.88607156.jpg
+n09472597/0.000858_schooner _ submarine_0.45444137.jpg
+n09472597/0.001679_obelisk _ obelisk_0.99677545.jpg
+n09472597/0.004995_rocking chair _ rocking chair_0.6926784.jpg
+n09835506/0.002215_stethoscope _ stethoscope_0.83343834.jpg
+n09835506/0.006177_limousine _ limousine_0.36074468.jpg
+n11879895/0.000039_nail _ nail_0.9986204.jpg
+n11879895/0.000142_flagpole _ flagpole_0.94802266.jpg
+n11879895/0.002031_cliff _ cliff_0.7211073.jpg
+n12057211/0.000038_rapeseed _ rapeseed_0.99618524.jpg
+n12057211/0.000125_wheelbarrow _ wheelbarrow_0.9721057.jpg
+n12144580/0.000022_Persian cat _ Persian cat_0.7563743.jpg
+n12144580/0.000101_torch _ torch_0.8528058.jpg
+n12144580/0.002815_goldfinch _ lorikeet_0.45599306.jpg
+n12144580/0.004603_cheeseburger _ cheeseburger_0.9747244.jpg
+n12267677/0.000105_junco _ junco_0.9662045.jpg
+n12267677/0.000209_stick insect _ stick insect_0.4180847.jpg
+n12267677/0.000425_lighter _ lighter_0.2532463.jpg
+n12267677/0.003904_corn _ corn_0.47393018.jpg
+n12267677/0.004860_pretzel _ pretzel_0.862398.jpg

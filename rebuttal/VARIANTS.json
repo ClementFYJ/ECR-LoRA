@@ -1,0 +1,92 @@
+{
+  "release": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/ecr",
+    "layout": "manifest",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "fast": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/ecr_fast",
+    "layout": "manifest",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "e2e3": {
+    "source": "archived_rebuttal/ECR_E2E3_20261108/code",
+    "layout": "manifest",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "fixed_a": {
+    "source": "archived_rebuttal/ECR_FIXED_A_20261109/code",
+    "layout": "manifest",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "mirror": {
+    "source": "archived_rebuttal/ECR_W2_TH1U_20261112/code_mirror",
+    "layout": "manifest",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "shuffled_cer": {
+    "source": "archived_rebuttal/ECR_CER_CONTROLS_41467_20261112/code_shuffle",
+    "layout": "manifest",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "orth_rmc": {
+    "source": "archived_rebuttal/ECR_ORTH_RMC_20261112/code",
+    "layout": "materialized",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "orth_release": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/ecr_orth_relfinal",
+    "layout": "materialized",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "ecr_pilot": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/ecr_pilot",
+    "layout": "pilot",
+    "entry": "flag",
+    "split": "pilot"
+  },
+  "cllora_matched": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/cllora",
+    "layout": "materialized",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "cllora_pilot": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/cllora_pilot",
+    "layout": "pilot_materialized",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "cllora_official": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/cllora_official",
+    "layout": "materialized",
+    "entry": "positional",
+    "split": "paper"
+  },
+  "july_rerun": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/ecr_july",
+    "layout": "materialized",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "august_rerun": {
+    "source": "archived_rebuttal/ECR_REBUTTAL_20261106/ecr_august",
+    "layout": "manifest",
+    "entry": "flag",
+    "split": "paper"
+  },
+  "paper_july": {
+    "source": "July paper archive: low-rank-cl/",
+    "layout": "materialized",
+    "entry": "flag",
+    "split": "paper"
+  }
+}
